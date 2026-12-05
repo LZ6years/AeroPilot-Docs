@@ -2,9 +2,33 @@
 
 This repository publishes the research homepage, nine flight replays, paper figures and bilingual documentation for AeroPilot.
 
-[Research homepage](https://lz6years.github.io/AeroPilot-Docs/) · [English Docs](https://lz6years.github.io/AeroPilot-Docs/docs/en/) · [中文文档](https://lz6years.github.io/AeroPilot-Docs/docs/zh/) · [Application source](https://github.com/LZ6years/AeroPilot)
+[Research homepage](https://lz6years.github.io/AeroPilot-Docs/) · [Full demonstrations](https://lz6years.github.io/AeroPilot-Docs/#demos) · [English Docs](https://lz6years.github.io/AeroPilot-Docs/docs/en/) · [中文文档](https://lz6years.github.io/AeroPilot-Docs/docs/zh/) · [Application source](https://github.com/LZ6years/AeroPilot)
 
 The application source repository requires a GitHub account with repository access. Its README covers installation and first flight. Detailed guides and the website are maintained here.
+
+## Flight demonstrations
+
+Each GIF shows 20-second highlights. Click to watch the complete silent video.
+
+### UAV-Flow · Clarify, then approach
+
+[![UAV-Flow highlights](website/media/demos/uav-flow.gif)](https://lz6years.github.io/AeroPilot-Docs/?demo=uav-flow#demos)
+
+AeroPilot asks for clarification, follows your choice, and approaches the intended umbrella. [Watch full video · 34.5 s](https://lz6years.github.io/AeroPilot-Docs/?demo=uav-flow#demos)
+
+### AerialVLN-S · Follow a multi-landmark route
+
+[![AerialVLN-S highlights](website/media/demos/aerial-vln-s.gif)](https://lz6years.github.io/AeroPilot-Docs/?demo=aerial-vln-s#demos)
+
+AeroPilot follows a multi-landmark route, adjusts its viewpoint near cables, and reaches the blue gate. [Watch full video · 50.3 s](https://lz6years.github.io/AeroPilot-Docs/?demo=aerial-vln-s#demos)
+
+### TravelUAV · Find the blue motorcycle
+
+[![TravelUAV highlights](website/media/demos/traveluav.gif)](https://lz6years.github.io/AeroPilot-Docs/?demo=traveluav#demos)
+
+AeroPilot searches the city from a target description and confirms the blue motorcycle. [Watch full video · 112.2 s](https://lz6years.github.io/AeroPilot-Docs/?demo=traveluav#demos)
+
+Scene footage is an HD replay of recorded trajectories. Phone traces come from the recorded runs.
 
 ## Build and preview
 

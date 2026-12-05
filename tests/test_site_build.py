@@ -57,6 +57,18 @@ class SiteBuildTests(unittest.TestCase):
                     missing.append(f"{page.relative_to(SITE)} -> {link}")
         self.assertEqual(missing, [], "\n".join(missing))
 
+    def test_complete_demonstrations_are_published(self):
+        homepage = (SITE / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="demos"', homepage)
+        self.assertIn('id="demo-video" controls playsinline preload="none"', homepage)
+        for demo in ("uav-flow", "aerial-vln-s", "traveluav"):
+            with self.subTest(demo=demo):
+                self.assertIn(f'data-demo="{demo}"', homepage)
+                for suffix in (".gif", ".mp4", "-poster.jpg"):
+                    asset = SITE / "media" / "demos" / (demo + suffix)
+                    self.assertTrue(asset.is_file(), str(asset))
+                    self.assertGreater(asset.stat().st_size, 0)
+
     def test_old_host_prefix_is_absent_from_published_pages(self):
         for page in SITE.rglob("*.html"):
             with self.subTest(page=page.relative_to(SITE)):

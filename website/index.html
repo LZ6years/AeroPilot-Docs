@@ -7,10 +7,10 @@
     <title>AeroPilot · Aerial Vision-Language Navigation</title>
     <link rel="icon" href="media/mark.png" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="v2.css?v=history-figure" />
+    <link rel="stylesheet" href="v2.css?v=full-demos" />
     <script defer src="episodes-v2.js"></script>
     <script defer src="paper-data.js"></script>
-    <script defer src="v2.js?v=history-figure"></script>
+    <script defer src="v2.js?v=full-demos"></script>
     <script defer src="table-ui.js"></script>
   </head>
   <body>
@@ -23,7 +23,8 @@
           ><img src="media/mark.png" alt="" />AeroPilot</a
         >
         <nav>
-          <a href="#method" data-zh="方法">Framework</a
+          <a href="#demos" data-zh="演示">Demos</a
+          ><a href="#method" data-zh="方法">Framework</a
           ><a href="#flights" data-zh="飞行回放">Flight replays</a
           ><a href="#results" data-zh="实验结果">Results</a
           ><a href="#case-studies" data-zh="案例研究">Case studies</a
@@ -108,6 +109,24 @@
           >
         </div>
       </div>
+      <section id="demos" class="wrap section demo-section" aria-labelledby="demo-heading">
+        <div class="micro label" data-zh="AEROPILOT / 演示">AEROPILOT / DEMONSTRATIONS</div>
+        <h2 id="demo-heading" data-zh="完整演示">Full demonstrations</h2>
+        <p class="desc" data-zh="观看三种任务中的指令、飞行与交互记录。选择一个数据集，播放完整无声视频。">Watch the instructions, flight and interactions across three tasks. Select a dataset to play its complete silent video.</p>
+        <div class="demo-nav" role="group" aria-label="Demonstration dataset">
+          <button type="button" data-demo="uav-flow" aria-pressed="true">UAV-Flow</button>
+          <button type="button" data-demo="aerial-vln-s" aria-pressed="false">AerialVLN-S</button>
+          <button type="button" data-demo="traveluav" aria-pressed="false">TravelUAV</button>
+        </div>
+        <figure class="demo-player">
+          <video id="demo-video" controls playsinline preload="none" data-selected-demo="uav-flow" src="media/demos/uav-flow.mp4" poster="media/demos/uav-flow-poster.jpg" aria-label="UAV-Flow demonstration"></video>
+          <figcaption>
+            <div><h3 id="demo-title">Clarify, then approach</h3><p id="demo-description">AeroPilot asks for clarification, follows your choice, and approaches the intended umbrella.</p></div>
+            <a id="demo-download" href="media/demos/uav-flow.mp4" download>Download MP4 · 34.5 s ↓</a>
+          </figcaption>
+        </figure>
+        <p class="demo-source" data-zh="场景画面为原记录轨迹的高清回放，手机展示原运行记录。视频无音轨，画面保留英文标注。">Scene footage is an HD replay of recorded trajectories. Phone traces come from the recorded runs. Videos have no audio track and retain their English annotations.</p>
+      </section>
       <section class="paper-method" id="method">
         <div class="wrap section">
           <div class="micro label" data-zh="01 / 框架">01 / FRAMEWORK</div>

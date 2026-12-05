@@ -74,6 +74,50 @@ let lang = "en",
   timer = 0,
   startAt = null;
 const say = (en, zh) => (lang === "zh" ? zh : en);
+// These edited demonstrations are separate from the raw episode archive.
+const demos = {
+  "uav-flow": {
+    dataset: "UAV-Flow", duration: "34.5",
+    title: ["Clarify, then approach", "澄清目标，再接近"],
+    description: ["AeroPilot asks for clarification, follows your choice, and approaches the intended umbrella.", "AeroPilot 主动澄清目标，根据用户选择接近指定遮阳伞。"],
+  },
+  "aerial-vln-s": {
+    dataset: "AerialVLN-S", duration: "50.3",
+    title: ["Follow a multi-landmark route", "沿多个地标执行路线"],
+    description: ["AeroPilot follows a multi-landmark route, adjusts its viewpoint near cables, and reaches the blue gate.", "AeroPilot 按多个地标执行路线，在电缆附近调整视角，最终抵达蓝色店门。"],
+  },
+  traveluav: {
+    dataset: "TravelUAV", duration: "112.2",
+    title: ["Find the blue motorcycle", "寻找蓝色摩托车"],
+    description: ["AeroPilot searches the city from a target description and confirms the blue motorcycle.", "AeroPilot 根据目标描述搜索街区，靠近并确认蓝色摩托车。"],
+  },
+};
+function showDemo(id) {
+  const selected = Object.hasOwn(demos, id) ? id : "uav-flow";
+  const player = q("#demo-video"), demo = demos[selected];
+  // Updating translated copy must not reload the video or lose its position.
+  if (player.dataset.selectedDemo !== selected) {
+    player.pause();
+    player.dataset.selectedDemo = selected;
+    player.src = "media/demos/" + selected + ".mp4";
+    player.poster = "media/demos/" + selected + "-poster.jpg";
+    player.load();
+  }
+  player.setAttribute("aria-label", demo.dataset + say(" demonstration", " 演示"));
+  q("#demo-title").textContent = say(...demo.title);
+  q("#demo-description").textContent = say(...demo.description);
+  q("#demo-download").href = player.src;
+  q("#demo-download").textContent = say("Download MP4", "下载 MP4") + " · " + demo.duration + " s ↓";
+  document.querySelectorAll("[data-demo]").forEach((b) => {
+    b.setAttribute("aria-pressed", String(b.dataset.demo === selected));
+  });
+}
+document.querySelectorAll("[data-demo]").forEach((b) => {
+  b.onclick = () => {
+    history.replaceState(history.state, "", address({ demo: b.dataset.demo }, "demos"));
+    showDemo(b.dataset.demo);
+  };
+});
 const fmt = (t) =>
   Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0");
 function address(values, hash) {
@@ -343,6 +387,7 @@ function route() {
   let next = u.searchParams.get("case");
   if (!Object.hasOwn(episodes.runs, next)) next = null;
   document.body.classList.toggle("reading", !!next);
+  if (next) q("#demo-video").pause();
   q("#episode").hidden = !next;
   if (key !== next) {
     stopCycle();
@@ -382,6 +427,7 @@ function localize() {
     );
   q("#seek").setAttribute("aria-label", say("Playback position", "播放位置"));
   q("#rate").setAttribute("aria-label", say("Playback speed", "播放速度"));
+  showDemo(new URL(location.href).searchParams.get("demo"));
 }
 document.querySelectorAll("[data-lang]").forEach(
   (b) =>

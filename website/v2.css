@@ -556,6 +556,60 @@ dialog .table-card {
 .mast .line nav {
   flex-wrap: wrap;
 }
+.demo-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  border-bottom: 1px solid #385264;
+  margin: 26px 0 20px;
+}
+.demo-nav button {
+  padding: 10px 0;
+  border-bottom: 2px solid transparent;
+  color: #bfd1d7;
+}
+.demo-nav [aria-pressed="true"] {
+  color: #b3f3d9;
+  border-bottom-color: #b3f3d9;
+}
+.demo-player {
+  margin: 0;
+}
+.demo-player video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #07121a;
+}
+.demo-player figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 16px 32px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+.demo-player h3 {
+  font-size: 23px;
+  margin: 0 0 6px;
+}
+.demo-player p {
+  margin: 0;
+  max-width: 70ch;
+  color: #bfd1d7;
+}
+.demo-player a {
+  color: #b3f3d9;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  white-space: nowrap;
+}
+.demo-source {
+  font-size: 13px;
+  color: #9fbac5;
+  margin: 22px 0 0;
+  max-width: 95ch;
+}
 @media (max-width: 760px) {
   .line nav {
     gap: 5px 13px;
