@@ -1,0 +1,52 @@
+site_name: AeroPilot Docs
+site_url: https://lz6years.github.io/AeroPilot-Docs/docs/zh/
+site_description: AeroPilot bilingual field guide
+site_dir: site/docs/zh
+docs_dir: docs/zh
+theme:
+  name: mkdocs
+  custom_dir: site-theme
+  locale: zh
+plugins: []
+hooks:
+- site-theme/docs_hooks.py
+markdown_extensions:
+- attr_list
+- md_in_html
+- tables
+- fenced_code
+- toc
+extra:
+  language: zh
+  alternate: en
+nav:
+- 总览:
+  - 五层架构与一次飞行: index.md
+- 01 · 用户入口:
+  - Windows 首飞与工作台: first-flight.md
+  - CLI、工作区与会话: terminal.md
+  - 运行一次评测: runner.md
+- 02 · Agent 层:
+  - 模型与一轮决策: model.md
+  - 交互历史与运行检查: history.md
+  - Skills：调用、组合与开发: skills.md
+  - Context：模型每轮看到什么: context.md
+  - Policies：改变执行规则: policies.md
+  - 插件 JSON：声明、启用与替换: manifest.md
+- 03 · 统一接口:
+  - 场景、观测与动作: interfaces.md
+- 04 · 环境适配:
+  - AirSim 与 UnrealCV: connect-scene.md
+  - 接入新模拟器协议: backend.md
+- 05 · 运行环境:
+  - 场景、本地地图与远端地图: unreal-scene.md
+- 论文复现:
+  - 开始复现: reproduction/index.md
+  - 重建实验环境: reproduction/environment.md
+  - AerialVLN-S：路线评测: reproduction/aerialvln.md
+  - TravelUAV：目标导航: reproduction/traveluav.md
+  - UAV-Flow：任务与成功判定: reproduction/uav-flow.md
+  - 汇总论文结果: reproduction/results.md
+- 跨层索引:
+  - 配置、命令、HTTP 与故障定位: config-map.md
+repo_url: https://github.com/LZ6years/AeroPilot-Docs

@@ -1,0 +1,52 @@
+site_name: AeroPilot Docs
+site_url: https://lz6years.github.io/AeroPilot-Docs/docs/en/
+site_description: AeroPilot bilingual field guide
+site_dir: site/docs/en
+docs_dir: docs/en
+theme:
+  name: mkdocs
+  custom_dir: site-theme
+  locale: en
+plugins: []
+hooks:
+- site-theme/docs_hooks.py
+markdown_extensions:
+- attr_list
+- md_in_html
+- tables
+- fenced_code
+- toc
+extra:
+  language: en
+  alternate: zh
+nav:
+- Orientation:
+  - Architecture and one flight: index.md
+- 01 · User layer:
+  - Windows first flight and workbench: first-flight.md
+  - CLI, workspace and sessions: terminal.md
+  - Run a benchmark: runner.md
+- 02 · Agent layer:
+  - Models and a decision round: model.md
+  - Interaction history and run inspection: history.md
+  - 'Skills: call, compose and build': skills.md
+  - 'Context: what reaches the model': context.md
+  - 'Policies: change the rules': policies.md
+  - 'Plugin JSON: declare, enable and replace': manifest.md
+- 03 · Interface layer:
+  - Scenes, observations and actions: interfaces.md
+- 04 · Environment integration:
+  - AirSim and UnrealCV: connect-scene.md
+  - Add a simulator protocol: backend.md
+- 05 · Environment layer:
+  - Scenes, local maps and remote maps: unreal-scene.md
+- Paper reproduction:
+  - Start reproducing: reproduction/index.md
+  - Rebuild the experiment environment: reproduction/environment.md
+  - 'AerialVLN-S: route evaluation': reproduction/aerialvln.md
+  - 'TravelUAV: goal navigation': reproduction/traveluav.md
+  - 'UAV-Flow: tasks and success criteria': reproduction/uav-flow.md
+  - Reconcile the paper results: reproduction/results.md
+- Cross-layer index:
+  - Configuration, CLI, HTTP and diagnosis: config-map.md
+repo_url: https://github.com/LZ6years/AeroPilot-Docs

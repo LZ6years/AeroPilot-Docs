@@ -1,0 +1,1010 @@
+{
+  "source_record": "native_history_200_20261019/selected_cases.json",
+  "seed": 42,
+  "counts": {
+    "val_unseen": 50,
+    "val_seen": 50
+  },
+  "cases": [
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3GNA64GUZN27H1AKRGKORTBVHSVQ5L",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 548.0,
+      "instruction_sha256": "b47cc63ee9ff8b882a701047bd968c4476660f6cdb0be30a688e0bc9a7e56a33",
+      "truth_digest": "33fed83d973ca440ba0bfdba7116bbd737442842072dade5c474d0a12b27cd02"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3S06PH7KS02E4A5WL7CSO4RFO521DS",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 354.0,
+      "instruction_sha256": "cdb78f626a8c5d057d21485bae4e4fecbbf3467f4a1ec5904bdf65ea0e0ac180",
+      "truth_digest": "ebbdaa995bfca2785834e8f024ab4660455b9393689bdd38fa1807ce20febee7"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "39RP059MEQRIL2T10X4KD6RIGN4MBE",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 376.0,
+      "instruction_sha256": "b7748668f0a91d0fd21d416ba9d64d05c0c7eeaed3adcebec3e22f1f77da9e7e",
+      "truth_digest": "b97e3a28148619ea1b82bfe9946b4838564680d502b836c62c9af3f23e5a85fd"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "33NF62TLXS0TDXRA3D4LWHIR14MKJW",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 366.0000000000001,
+      "instruction_sha256": "a219481675a6fc0ae0b000ec8d6ba48a6d26eb0d11b0613a7a85f33fbade078c",
+      "truth_digest": "8e9e839b147bd7c133ae357be8c997c9d468e462d8cc9a6f8b4321cf41415cde"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3HSYG7LRBSWOOHXSLY4XXWI4MJ9KK4",
+      "scene_id": "2",
+      "difficulty": "medium",
+      "reference_path_length_m": 292.00000000000006,
+      "instruction_sha256": "119ce64db5a9822bfbb387944e6a981931af9cbd772ec5eea8a20fb50f087c68",
+      "truth_digest": "101af2975303c08a12320013f02752431fd152cc5cefc6f105f24b8659204eb7"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3BF51CHDT48V91PGBKRI1KN3A4D0HI",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 419.0,
+      "instruction_sha256": "04b22798a03736019ed9566b45c6b5a1187052fc94705470e85539532039bf77",
+      "truth_digest": "ad39dc2541ab046b2b0e2199f8a32402b18a046911e3ef744ef3a4b8db079117"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3GDTJDAPV39ZJ4VUXLKAM41HGS98ML",
+      "scene_id": "2",
+      "difficulty": "medium",
+      "reference_path_length_m": 262.0,
+      "instruction_sha256": "719e7ac6a5dbb63be7158abeb39977fdedd4ec04dec24c8b0c7b01708d118c4f",
+      "truth_digest": "0fe50d4ba49d4c1957e39fa9efa99d0313b4a19edee5ad9124c0af97a5bca610"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "33PPO7FEC4DP4G1UTEXYG381C61IDU",
+      "scene_id": "5",
+      "difficulty": "high",
+      "reference_path_length_m": 458.0,
+      "instruction_sha256": "4bb570054812855092aa04b8265252cae96cee3d2d8188b219aaa592dc260e60",
+      "truth_digest": "151151ca6996875b389eefbef32da6947d2ea010416bf337749bd3cebe21f436"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "33FBRBDW6XXMAIJ3KWQWJ8W5HHLC8O",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 406.0,
+      "instruction_sha256": "641b72aa86dfde0253d3a1bb2418bfb8a9cd878ca58111fd7101222c62e4fd56",
+      "truth_digest": "892376d250f7d2c8e73866880432bf51390e7dd0d098c43b7fa5f9462f5f7f8a"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "34MAJL3QPDLXEH0IF0PI9TC662S34R",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 404.0,
+      "instruction_sha256": "5741ab4f3caf5970760727d44756a6c00ecaeb93d530688bd18440760d8b03d2",
+      "truth_digest": "7455e5fcbfc1ca5c6a15f65fbc2f904475f69f04cfcff1e1713a8209027c774e"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3U5JL4WY5T79UF7WZPW6G91AHFF4XI",
+      "scene_id": "14",
+      "difficulty": "medium",
+      "reference_path_length_m": 206.0,
+      "instruction_sha256": "34e14070f17bd11e823ed35dfdcd9b349db7ff22c092d0722728a4407b343a6c",
+      "truth_digest": "a4d30196386bd3d3ddcf334360104b52b72e894535d4203c1caccb6a65b941b2"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "30H4UDGLTBGKPWUBJ2ML8QW75QLMP7",
+      "scene_id": "3",
+      "difficulty": "medium",
+      "reference_path_length_m": 211.0,
+      "instruction_sha256": "455c1c448c0c83175c5b4779528c9b13ff92dd3947a6974185edbd03978ad1c8",
+      "truth_digest": "b3769dc7dd8c18c7dae0c3b556cbb95cbbb3b9d13c9e2360dba0d4fb2e2343a2"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3GU1KF0O4RZO65QESDWCUALDLI8PBM",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 523.0,
+      "instruction_sha256": "ad7f23aff13b41d902e1c24f3538fd34c45dc8ba241af6051ecf1f3d9846ff3a",
+      "truth_digest": "93d73b413832b503549305d9bd503b4fe1f09dc1e7924ac6002acb7f88fb4e0f"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3OUYGIZWRGWNMIN4UXZNATPUUDU0PS",
+      "scene_id": "10",
+      "difficulty": "medium",
+      "reference_path_length_m": 292.0,
+      "instruction_sha256": "75065e008462461f70ae529ddaf3ee819738117da834aaf8d97b8f9e280b7626",
+      "truth_digest": "2c3fc4a134a7bef163f5b56e0fbe8f3de7856535c00c033cb882a79892e8d9e6"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "39JEC75373ZKLUFGSP16BMGDPQ1CVR",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 511.0,
+      "instruction_sha256": "264e8e63830d2b758096e25e22d4d3ae70a3d0329179d4c040aaaeb48a22090f",
+      "truth_digest": "8ec2f58c3248ca1feaf8f5ad321a4900b8838a4b5fc0d4936e8cfad88e34c88b"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3AWETUDC9BQS7H6QLWMV7VR4SAAZI9",
+      "scene_id": "10",
+      "difficulty": "medium",
+      "reference_path_length_m": 284.0,
+      "instruction_sha256": "36eed3f208084ab941c8eab484a5a3e69d9bf94affdf9a20d5ed22a85bde5eac",
+      "truth_digest": "ca74098501b2b487cccaa59a681a08b5a57a40ef916dc7992f73ae7e9456ea55"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3UJ1CZ6IZQNJUHPXJK9TMTQW026S5B",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 392.00000000000017,
+      "instruction_sha256": "a21168234aaa3c98c46519252a0744f1f99ac631a515a0cce11b326f772aa9a3",
+      "truth_digest": "0e51421c319138250b8424d6e8de6549ce7df3a501fe60039711f482f59eb405"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3SITXWYCN47TFES5E46TON7GP7PBXM",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 359.99999999999994,
+      "instruction_sha256": "bd03b2d69a4cebf8a406f471f1bd88fe771b99bd7bff0d3ee98e70ce413ba069",
+      "truth_digest": "75750fe12b292b484f4e5691fb324495b6afcbd4912597ae581d0435eba8463f"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3IGI0VL64GI8ME3AG3O6W5GH3R7NOY",
+      "scene_id": "5",
+      "difficulty": "high",
+      "reference_path_length_m": 340.0,
+      "instruction_sha256": "78325310a612b2318aa67af69c2178b92549e2950a1799935e00e08df76cb3ff",
+      "truth_digest": "855f2cd38f0aefccba1b885e85ff3b1a8b00b84544eb9105834653193eb69913"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3OJSZ2ATD1UXBJ55VHBIR2U0DB375N",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 432.00000000000006,
+      "instruction_sha256": "27d46bc5140e81a99b2ac4a2b73782fccf8ddd5504d29e3c26121c5464c3f085",
+      "truth_digest": "13882fc31b64f84a3efbae43770454608fcadef31821634206f419d8058d8013"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3UOUJI6MTMC8BD1BEVNOTDZ4FNBXUV",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 326.0,
+      "instruction_sha256": "f51a32c61a7d0d1e6a3b9c98a2375515dba56ac601884ef15d85b8aaae067cb3",
+      "truth_digest": "755387d076a6e5958272f373d9ead70f44308a61a94a53af7e0064ded209c409"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "33SA9F9TR6SCXHZZEQCXNCZUKUKEW5",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 445.00000000000006,
+      "instruction_sha256": "00aa2911771a336700b7d0da20a8f10c1e73c587eca9b7bdb15f9bc8e56eff10",
+      "truth_digest": "f73cc46abbaa4a3f330061c39180efb52f5e6e2bf018f2b4a082f2c381e33785"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3B3WTRP3DK09Q5ABSV747RIUNNI292",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 371.99999999999994,
+      "instruction_sha256": "f5169a7da0cb550bb43bd543faee30124dedf781320d4a3781add9574f923946",
+      "truth_digest": "41ec27851604abab5090aae7c912aaa54ac01e7732eeabfc55d9a34b6d62395e"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3F6KKYWMNKZHIHCLQUAQLB4IR9FND0",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 282.0000000000001,
+      "instruction_sha256": "c7f5cd336c1ce8746de11ad9cf4fa772490bf5803cf6c3b158b2cfb8699a277f",
+      "truth_digest": "7e56527b483107d66b7536dd0afa7e05e03d1dd3740ccda1a6cd95e0757cd95e"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3OWEPKL08IA118BBZH74LJUMCFFN7F",
+      "scene_id": "14",
+      "difficulty": "medium",
+      "reference_path_length_m": 169.99999999999997,
+      "instruction_sha256": "9ed5f66f64317a94556562dcf39c66bdd576a1cb9c54d8f40454620bd0d2eb0d",
+      "truth_digest": "0c8bfc8008efa0a4d78cf4b59588ef3421c1f239cd64e173d9f6a0b41fe9014e"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3L4D84MIL8Q2B7Q2XS1OJP2Z8KEJHG",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 534.0,
+      "instruction_sha256": "fee8e11c589162a8321d232392595abcf18cfd59f2ca0c8240ee1dcd0146edcb",
+      "truth_digest": "0c8bbbaeec272d57dbfafe113f4d4dfefbbd53f66c278ea8b98954c1d38a6d13"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3YMTUJH0D1E2DYYCUFV9R6G41GFT43",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 410.00000000000006,
+      "instruction_sha256": "549eef607202aed175dbeeaa86bf7e907bea63052b057719894cede829a93145",
+      "truth_digest": "e8259e9d6cdb247da56e495f258db99dd710530d0ff61d93e7f8e836de3b5587"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3OE22WJIGRMO2G0ZSHSWZ53BQD0QUX",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 387.0000000000001,
+      "instruction_sha256": "92f7a48aa5141df987a6762c9fe106491da4003730bfc1f0f26f0a2999400f04",
+      "truth_digest": "309b536ba5f55d0227b993714551a19d83d33386bbe8772490fa40ac4fb06f63"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3TAYZSBPLU6RVK6A117VOMNKEYF2SU",
+      "scene_id": "10",
+      "difficulty": "medium",
+      "reference_path_length_m": 289.0,
+      "instruction_sha256": "a2181e3bab4f324e79a4398e74a4d5bb21c509f6f6a31f824173df99a5f3b31e",
+      "truth_digest": "a7488a1dd802978a7fd8678719d98bd03693e987a2785d11e19f78c458455b50"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3ZPPDN2SL4U1LLMRLF259SRJLSDE9Q",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 467.0,
+      "instruction_sha256": "29b8f282f6feb751de32548f69672e7a1b4a5e21d20ef00ac20863632c560480",
+      "truth_digest": "2c2ab180ba1b14f0ac3ad25ba90abaa09a058f73ca534386b86e9ab5cc6df3a6"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3H7Z272LXG50JECQJQL68DHI3SWPLL",
+      "scene_id": "14",
+      "difficulty": "high",
+      "reference_path_length_m": 370.0,
+      "instruction_sha256": "512b7569247e66a53da257c20034862c3088e3a52dff7ce61c787dcc5057ddf9",
+      "truth_digest": "1da57f6e5a171cfe4734d7261cde2f80a40ce957e26ece10dc65b20d094cfc15"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3NS0A6KXCD6EBQ0VV8MSMJEODX0ZGZ",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 318.0,
+      "instruction_sha256": "6874357998a434c48c4f38caf17ac80b597dfc1ee4424f43fdffba14ba8cea5b",
+      "truth_digest": "a880f57cc1c5f8ef797913db054347095c8426663c1647224a8c46493036200d"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3TS1AR6UQZCPDGYU1TORDELD34MF7I",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 375.0,
+      "instruction_sha256": "5c0eea3789b9afa15005ed652ed8648b0dc1f081d28681c167a44a2c29faba54",
+      "truth_digest": "85d6bd3e151827963061fbf1afdd40886d7eba0478d15b603f3810fc6858f630"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3IX2EGZR7KHF0145TXDIXT45WXXRJF",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 365.0000000000002,
+      "instruction_sha256": "081c5cfee0a14279f8db59142271fd30fb7d15321df0e095f6b4674faed7c59f",
+      "truth_digest": "751118e5c945cecfb000b7066a0bbcab0d698ee0d38a3fc2dce465e30cd4c442"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "36TFCYNS4D836RVREWGPAYAEQF5XHV",
+      "scene_id": "2",
+      "difficulty": "medium",
+      "reference_path_length_m": 229.0,
+      "instruction_sha256": "0a4d385194c81e06800e5f5aff90264198422f28ae036401a6979010368a753e",
+      "truth_digest": "75ab4b0cbdf5c2e8f8968670809b5ed51957b2e27cedab1f301c761c3baac915"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3GFK2QRXXIFC1Y663PJUJITH6SS5WJ",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 342.99999999999994,
+      "instruction_sha256": "ced4daf054cefe5eee101f6800c6de77af9c4b14768f4b7121bc2d2789675f68",
+      "truth_digest": "277bac1e7687593fe1df4b9252a4aaa96023bf6a9d04d514bc34f70df1a88fdf"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "34J10VATJOWJTP5ZY03IG2F0OPSQIA",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 338.00000000000006,
+      "instruction_sha256": "8ddaba4ca3bae2b9255d759e1609058da41118754f7c7432b344caed92891c54",
+      "truth_digest": "622093ca227e198674f7c593ced2f9de362824d1ac6766381e48040e3770f6a6"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3634BBTX0XSM20FQKKSO43BN9B0IFV",
+      "scene_id": "7",
+      "difficulty": "medium",
+      "reference_path_length_m": 275.00000000000006,
+      "instruction_sha256": "fe156c70545891b6258be35caa9584e4f966ddc4243a9db675b284c6ed77b7d5",
+      "truth_digest": "1109d3eb91270db499650605b8621540f72c58f256df3f5bc7211aa998499778"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3NL0RFNU0OL3AF8P06HHQFT8S5K4KI",
+      "scene_id": "5",
+      "difficulty": "high",
+      "reference_path_length_m": 340.0,
+      "instruction_sha256": "71ac24318c090352da87817bdc1c7355ddad6c10d05bf353be25135c80b8b369",
+      "truth_digest": "855f2cd38f0aefccba1b885e85ff3b1a8b00b84544eb9105834653193eb69913"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "36WLNQG7888K9E1OJZG10YM99RSBE7",
+      "scene_id": "12",
+      "difficulty": "high",
+      "reference_path_length_m": 345.0,
+      "instruction_sha256": "822c02824f3591dee9dd7d5a03cf97fe1b2e0d1859387b545fa0c7868044ece6",
+      "truth_digest": "b81dc1ea1326d1e3f469fb72d762a14da2b341a4cfad6326bb0e39afb6c5bbae"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3LKC68YZ3J1Y98CO84FTSOT8N9ZWOP",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 416.9999999999997,
+      "instruction_sha256": "0352daf41114d3d76832932970fabaf7e22740aa77620b7f5c301b8e84ca2f01",
+      "truth_digest": "3567185338e1ac35e38c770657fe9361d3ee0e0d0e4aa70ae038f2fd7a2e1d9a"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3L0KT67Y8NEHW5ZHUMEQXQOPVOSSY7",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 368.99999999999994,
+      "instruction_sha256": "58ba5ca3ba20cb34f0465ebce3179450da0ec000927c4bd62c1604c565458191",
+      "truth_digest": "ada47015b156e8b4622cf98f87cde16b3a403772466fefe60de753f43fa6812b"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3YDTZAI2W6E14EM3SWBZL0X9AJX41N",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 394.00000000000034,
+      "instruction_sha256": "9abd7b03223fd04f78ebe85993aeef72f83eb6cfddde36a00eef27be8fa09bf5",
+      "truth_digest": "5fe3ccc3c2a30f1661f4fddf28c79264a8669b6912ed3b7c57d17ccc54deeb1d"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3HYA4D4520HIRF1OVH7WHN451462F0",
+      "scene_id": "5",
+      "difficulty": "high",
+      "reference_path_length_m": 305.0,
+      "instruction_sha256": "1a4adacc872ad6b5cbf45392a32190df7fd55a66d52ec1647060a6124d3ce1d8",
+      "truth_digest": "6bf27ca4747dad3f6db1e66a4b56da56cb163ffe0a5184f19a519690db8db7b8"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "34Q075JO16BK5Q429VOX9X7WTA610Z",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 387.9999999999998,
+      "instruction_sha256": "4d19e77fc2d566866c82039a2735aa6a46646fec299cb664c0dd9e6c33a95b77",
+      "truth_digest": "8518d7f69f7772da5cfa6df13b1cc0a6101fcabbcbf54828dd39288152561480"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3WJEQKOXAH0G632K1XLQY3J917C1A5",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 330.99999999999994,
+      "instruction_sha256": "695e75e5aba360bb15dab76e2e351a4e0242a62ab427a303616e8479fe477ac8",
+      "truth_digest": "440b8de8d7a344719e5c2a8bf34bd8bd66185170acb5a548cca227e71b939862"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3FFJ6VRILAMV5W00H2931WOIJQRI0J",
+      "scene_id": "5",
+      "difficulty": "high",
+      "reference_path_length_m": 387.0,
+      "instruction_sha256": "6f73e2d4f9f3b0bc434cf498fc6df3ee397aee0c8bb0fb6ff057819f8162f46a",
+      "truth_digest": "8a5d4abf311e352ee0fdf6f8d6f7bef117084dcc91bb794e69dbf8b4487f2b59"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "333U7HK6IIDLZRL0BWIYS4N1IQWDJA",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 338.0,
+      "instruction_sha256": "2475cb82d5cb05c3c2f650dc2d9cf9b4bb342581c10dfe3c3837119869af8379",
+      "truth_digest": "60f9f92f3c4ea61d67c95731c904697230018146885952b8d6a9b09001e2769b"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3H8DHMCCWI9GABRITHIATJNEWFFDKR",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 329.00000000000006,
+      "instruction_sha256": "cacb1bc4b9f5ec75c7abd293ebed27b99067b27cf91c2d0805a510e2a215148b",
+      "truth_digest": "970a86e953a5e35eff9a810e2369bb0360f629e145b12a240e00c726f6cc3bf4"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3STRJBFXO5PNR0NFF7IPYN50XWLTKW",
+      "scene_id": "5",
+      "difficulty": "high",
+      "reference_path_length_m": 361.0,
+      "instruction_sha256": "72c126e30a0fc142923333175c158b3b1fcd097b23df7478eb5b76e1a2ab15ca",
+      "truth_digest": "7268bbc5712ef9348514135456a13515696d6981e2841acdaa9ef6358399f01e"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3DUZQ9U6SVM0SB4CPBR6QRKVP34SVG",
+      "scene_id": "5",
+      "difficulty": "medium",
+      "reference_path_length_m": 235.0,
+      "instruction_sha256": "e85b910fb0d7c10bbc500ab78c56a687ed5ce968a2332aeb0a3076ca7edc5efd",
+      "truth_digest": "170d5029323e2d83cc283930b4a45843dbfc7537b2e30643fa0bf8e72a14cba6"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "33PPO7FEC4DP4G1UTEXYG381FIWIDG",
+      "scene_id": "2",
+      "difficulty": "high",
+      "reference_path_length_m": 318.0,
+      "instruction_sha256": "663a76840a57ddb15815180550ff6b69b6fb3a692054fab9fc81e7000a41544f",
+      "truth_digest": "4f756a181f3e6cd74caf4deb35099afbae560413095d85a0ad5bebcbc5dffd05"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3KV0LJBBHBJ519AQWUQADLWM1LZRMF",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 339.99999999999994,
+      "instruction_sha256": "1605af79b1220ae7e5d3e0b8380ef7f027ae6ea9f782a1f9c98242e134950194",
+      "truth_digest": "98c334b97caf621b20790237036b948242c75872212e7a6e66abf72e5e512fab"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "34Q075JO16BK5Q429VOX9X7W10P015",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 392.00000000000006,
+      "instruction_sha256": "ed84f3588813b8e61e22bd00e5aeac0ef786530335e8ef6d63e93a6fc2b50172",
+      "truth_digest": "6f26f8bdada48bd7b74fcf9ea354bccd207b8c7071c421553ff7e126f7beb1b3"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "39OWYR0EPTP8S0UVO2ERQR5A55DYFM",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 433.0,
+      "instruction_sha256": "5b4558e11e60371778ad008f572596b6e2f351395fc53f317c63b0e5fd042fd7",
+      "truth_digest": "2371a0d84696003285d2dbc6ead6dc0a5550d54b22d3b0c0814c412887a733e5"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "39DD6S19JY9GRC44PDW4MGTC03XEZH",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 449.9999999999998,
+      "instruction_sha256": "f2a1f858ea4ea33ae7a054a93395898b97b15f8290a798eb9642196e6ade1823",
+      "truth_digest": "bbaeaed6698e595e627cfee2b4564b531dc405ebd8c5dcdf372dbf3be5cc89e7"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "39DD6S19JY9GRC44PDW4MGTC1XTZEN",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 288.0,
+      "instruction_sha256": "169ecebd12db857a1a7b7d044660c5b553da6bac6cdb38c6bed6baefa821e8ac",
+      "truth_digest": "c4433882979a4482fb26d27f7ae14a5d0ac3f9c88aa1995849b46a6a21f75321"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3JWH6J9I91BO3KE1CYJKQLGINY2NBB",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 375.00000000000006,
+      "instruction_sha256": "b7c7f0c11333e84f4bae62dd648b855061759df62f6ba58f8570e9c5d822a19d",
+      "truth_digest": "f3c064ed2b71c0bb472a219361869d751ce54cdc36789ca97c4d55d38ebcccfe"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3LO69W1SUCBU61JRG7VJE43QY12LG2",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 459.0,
+      "instruction_sha256": "c46320cbf8bb29011a78f6db63f081bac3c5a90ded4cc807a6c724a4fa874a57",
+      "truth_digest": "37da6f88bb559d7885317f884c5116201cd6180edfe6cb5270d5b76219a8906f"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3TXD01ZLDDFHDBD1UKLJW226LQ14UD",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 314.0000000000002,
+      "instruction_sha256": "2b43a0803d71462edcd896494879061d56bb78acb8419d562647789daf60d031",
+      "truth_digest": "5eb7cdb9be7309d54f6326ec985754cd2649485383737b94b9d72ef601bb6a7a"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3KYQYYSHY45Z02CXR9A3004NHIMODG",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 337.0,
+      "instruction_sha256": "ea7b2fca17ba44fe27922d606dcecc495624b56bde270f5b656f01c7d7e8a7b3",
+      "truth_digest": "b3d1bead9a58841b56f4e5f2780b6da26dcef7c99c00d0cda3be4e7b6428a7b5"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3CCZ6YKWRGH1P2TYAE925YL699K95B",
+      "scene_id": "12",
+      "difficulty": "medium",
+      "reference_path_length_m": 185.00000000000003,
+      "instruction_sha256": "8375e63720ffd2474dc7d19e5029c847163cb7ae83b3caa0a3c046c4de88d1fc",
+      "truth_digest": "adabdce02caeb13474d6d49a480c0e041b458e920dd6a10f11e9bfbb60764e11"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3PZDLQMM02JBO3HE4FHV9HJ2UGN2C2",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 316.0,
+      "instruction_sha256": "cd0f821b26055f77b51c102adefb0fe5be32b615c65223b8a07166956f58f6d2",
+      "truth_digest": "950d7d7b64815b85140df2e7620eb8b27cda371cc4663d73ad8401394c78daca"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3ERET4BTVV747LE1H1D87N4OBTY9K8",
+      "scene_id": "2",
+      "difficulty": "high",
+      "reference_path_length_m": 372.0,
+      "instruction_sha256": "3c9e61bd387b0ac73ed6386203a6ec0fa1954c5c52ed40a1229503c1f501858a",
+      "truth_digest": "7147d7e93f1623088b375ba385d193f642fe181b6d0713787c72d9cf7d9ea84f"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3GNA64GUZN27H1AKRGKORTBVHR6Q5U",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 502.00000000000006,
+      "instruction_sha256": "b8564d614f6b4a851de7a33d4ae7cf6e75c791a09f903919d29af9c07692cf7e",
+      "truth_digest": "91b278257c505e4c6ba779414133b9edfd632454a0a7f460ec06a8e5e8fb268f"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3EF8EXOTTATR7W5OV3Y3R2MSSV31JL",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 534.0000000000001,
+      "instruction_sha256": "1d3de67ef13f5b98dbbd3ead79b357b0ff4a815bced6b5ca592e5f2caa407e7b",
+      "truth_digest": "7962bc12f8f70ed5ecde9611112c41196819cbdb7ccd698baa171581e2ac7f38"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3P529IW9K7JOS1NW5NP1WJ3E4ADFLR",
+      "scene_id": "12",
+      "difficulty": "high",
+      "reference_path_length_m": 306.0,
+      "instruction_sha256": "28b81c15daddd7c810cbfb39f40bfe1c1e4abe5d718d2215a03f1b980d16b405",
+      "truth_digest": "f6adc9264d1b06850cc7bacf3988b093e56c10c440f3ab8817f342057f7d158c"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3YHH42UU5KDXVX86256GTCGA0OWL0Z",
+      "scene_id": "5",
+      "difficulty": "medium",
+      "reference_path_length_m": 269.0,
+      "instruction_sha256": "e904fd9da793ce9ed12ca0ea25a0b5129c189ff7de7d20b16c4a3d6adba36235",
+      "truth_digest": "05d811e6ee9ff6165454c82364cd5d1b986f66a6dba217d2d537146410bfc5c8"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "38F71OA9G2U8YJ5H5ZQGWWI3XY6MFY",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 317.00000000000006,
+      "instruction_sha256": "aa33bbba25698448c2d88e7c2747b61e33057606cce34189d6842b8839e5c055",
+      "truth_digest": "2c406530bc5cc08c26cddd40a1a5b98581186e4cb881cfbfd632903fa4a040e6"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3X3OR7WPZ8YFDMD9X9JVMRMSA9PL84",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 392.00000000000017,
+      "instruction_sha256": "4ca6a0ef1e2fe64fcecbcf33b7ba5ac5bc7a2363670138a7f36e3056a927a02e",
+      "truth_digest": "e7373a8d3928ba27d486ac26f77eaa8b7e9f0ee2b388bf3b20835d7c2dab7d0a"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3NS0A6KXCD6EBQ0VV8MSMJEOM2ZZGH",
+      "scene_id": "2",
+      "difficulty": "high",
+      "reference_path_length_m": 309.0,
+      "instruction_sha256": "870476a76ad7f85a41981e9f59079a96b219438b316a62e73add5ca8cfbbadb5",
+      "truth_digest": "25e0399a4c6d38be4c737b20d493636805c85eb02f25624c69a85e643dab8e20"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3VELCLL3GTHB2UJSCD7IC4U0ZT5F1P",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 326.00000000000006,
+      "instruction_sha256": "b342370113dd40309c8701f8b37fdb025cee8f7b66f8e50a6962492ddcb44e57",
+      "truth_digest": "d837096844464e0fa6ccb45fb3eda3c762bc428a7a8260cffd4cdab3131f9d13"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3KOPY89HMH0NHZJ3I7CMFV1P0EJ3JP",
+      "scene_id": "5",
+      "difficulty": "high",
+      "reference_path_length_m": 479.0,
+      "instruction_sha256": "c8f516caccc72629aa7f71a6788129f2dc44439d8bc234bf9183ed8d2132e934",
+      "truth_digest": "899630bad59cd9eb3a1c05a611b8d850cf8d58629e26a349a3627969f78ac542"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3R08VXYT7LTRO2KPRIYRH27DVYH7WS",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 463.0,
+      "instruction_sha256": "162d713242dab84db2ae11c7d576d1010f3655617bdaa08b9d15f5114fc46979",
+      "truth_digest": "e3c8e4dd82d0fda6723d79f7a01d78973ce068f2ba9f394df5f219c327cd356c"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3WAKVUDHU5EEWYVKWIJQZEMGCQ4U7W",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 433.99999999999994,
+      "instruction_sha256": "236c1e375022494d09e6c21347092c26672096edc8c042e05b49ed6b1f7359c5",
+      "truth_digest": "fecc188d0b2e4d3551092ad44325dfb3f2cc89354beb5db50691e882a5d30978"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3YJ6NA41JKEUOOOQG59TSY4QVHMJPW",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 277.0,
+      "instruction_sha256": "922c2578e64660024d2804d02ce43244e7e050099028976fe447ef4dc9ae77f1",
+      "truth_digest": "1cbd50f0530962fc276d405d7bfb7ebb6b1981c239b8e3765e023517e5b3c3da"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3DR23U6WEECK50V5JL7M0SSVGYYET7",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 330.0,
+      "instruction_sha256": "6455600432e5973c6094c3cb56a3346ede2d5b5869e10babc90f8a2147f78756",
+      "truth_digest": "6a9389c0461d33363d799d7afcd93b7a01008c3f907abad30ebae62e4d9c11b9"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3D8YOU6S9NIVSYHFD8EYT0ML6CA6UK",
+      "scene_id": "2",
+      "difficulty": "high",
+      "reference_path_length_m": 591.0000000000002,
+      "instruction_sha256": "e734441b842de5710c71daacba326c7eb377f494e9bb6504fd0e3b20441f606d",
+      "truth_digest": "da3a974245c98a0bc410e9ecefde9c065f3a42989c9f789b5e40af053cf393d2"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3D4CH1LGEJRZ5ZIIRAST9VCVYB89GO",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 258.9999999999998,
+      "instruction_sha256": "f499794b5dc427724732d2a85578575e10a3d7164a9ebacf722ebc953e0abf08",
+      "truth_digest": "2f65c819c4bdbf14426f659eb7c47abf6e0592f9b3fc72810c1173ace86ec27b"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3F6KKYWMNKZHIHCLQUAQLB4IQW6DNQ",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 249.9999999999998,
+      "instruction_sha256": "8bf3acafeb1bf6c53dc1aaa398cff171f89e8be53f9b1472c0b0ae67ca03c330",
+      "truth_digest": "a6018bad41ca3ede4aa83346dd3b23d3ddbdefc3dd42279c70ee831aa7abbcc6"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3FE2ERCCZ668PZFNWI1Y0ULCVXNOPK",
+      "scene_id": "12",
+      "difficulty": "medium",
+      "reference_path_length_m": 202.99999999999997,
+      "instruction_sha256": "cabd0d8804797282a9518e4c6568256e8613c686aabdb951a1b934729ff41ee5",
+      "truth_digest": "f12e9132000d5a1f9dd4d826a276ff1c6a9b2acc927ad30bdf364252e81c4296"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "33NF62TLXS0TDXRA3D4LWHIR1PAJKP",
+      "scene_id": "9",
+      "difficulty": "medium",
+      "reference_path_length_m": 245.99999999999994,
+      "instruction_sha256": "726a0394535f89f236e41b7a89aab3a06fb9d2dd081a4d90267c13c7efd74966",
+      "truth_digest": "586219af1d0747c0479c768f65a6a881e8142cf67f29f6d1e194f19a0e043e19"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "31Z0PCVWUTDZWLGVWDTGUI0ES46T7W",
+      "scene_id": "12",
+      "difficulty": "medium",
+      "reference_path_length_m": 267.0,
+      "instruction_sha256": "ad7e7f4291f3dcc68645e31e3ed2fd14fe751b0ac201038f31ab5bd94736350e",
+      "truth_digest": "b55414a696417ac59c9a736556bea3aa98fa79ce3aab62d220c18b075013f79e"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3SLE99ER0WBIK9SKFMUEL8NRXQ1ZBN",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 468.0,
+      "instruction_sha256": "fb8a86b22f9457f1772cc3e25329909067caed11505187ee52cb98e6da798016",
+      "truth_digest": "74834caed231c1f34176e444a7610b3a32cedafdb8182161c6db6cad48a33390"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "33L7PJKHCPW3WZLE6ILM8IW95VQ8TS",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 459.9999999999999,
+      "instruction_sha256": "52987409bbc0efa9fff53fa4b8dee6b2ff6b27cac7ffda557f9e8b0ad4f5628f",
+      "truth_digest": "8caca77309b5464c73fca261b6a7390b183a44d386865b663d9f92b32f7d64fd"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3IKZ72A5BDEEG1QHH05G9B732LXFN2",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 663.0000000000002,
+      "instruction_sha256": "bff66e56a9fa207d59a34603dad9d85c0667ddb0fce516875a42b3d5385642dd",
+      "truth_digest": "03d1d91823559a647ec205c7c6b82da248b9b45b9569318894a0721694e44717"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3IGI0VL64GI8ME3AG3O6W5GH4OZNOL",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 465.0,
+      "instruction_sha256": "d589b5e3e82c930d8ea4fd3c6d82961d5be3921906ede4d680d4bc254b6d439b",
+      "truth_digest": "a2c2cd9f1ecd9186e710f06a094771536fc4a7cf9de48ad47d73523c5452e0b3"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "32UTUBMZ7PU1BPNAEP5B02AV9JUVBQ",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 343.00000000000006,
+      "instruction_sha256": "b28206a3d256476191c31ca641662657bef311e82447f083b05de2b9b09e217e",
+      "truth_digest": "30e6df338b8241d6086b11e65957fd2d39debfeb2e57511281f1f05c685bf59f"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3J2UYBXQQUAFCC5ZF10E4TYD1I3067",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 342.99999999999994,
+      "instruction_sha256": "96bd7011b56af37a0912d73e932390de04569177142bcee7318eb8d996ea91e2",
+      "truth_digest": "277bac1e7687593fe1df4b9252a4aaa96023bf6a9d04d514bc34f70df1a88fdf"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3B2X28YI35DGWZ89DHX3OAUWZBGB65",
+      "scene_id": "2",
+      "difficulty": "high",
+      "reference_path_length_m": 317.0,
+      "instruction_sha256": "779cfbca055b876b2b4cc7993d1e2441620a748a5c7ce1721425a829f08b8839",
+      "truth_digest": "d194dc1256f463da33ac7a10217432a297ebe278cee195586f3163d282d2210f"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3EFE17QCRL3VAA9SKMA2BQTM5OFHSP",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 545.0,
+      "instruction_sha256": "c245c51538cff9cff95944b00ede099277993ac961ed776f9974bb73b93970c3",
+      "truth_digest": "17ae02f75ff3efe18c2e6afcb576736016a99910c2b71cfd421da2be2e700894"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3A4NIXBJ7FXUYBFDRATER9NNS10MLN",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 607.0,
+      "instruction_sha256": "510cbd61aca10a67cd5be164a6448d13e96d262776e13aaf46122acb8ee7d190",
+      "truth_digest": "71bf14c383efd1085be34ef58bbb001e265d321885505a6f57180795efcf79e9"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "34Q075JO16BK5Q429VOX9X7W4U1109",
+      "scene_id": "2",
+      "difficulty": "high",
+      "reference_path_length_m": 466.00000000000017,
+      "instruction_sha256": "f7248d2ab808ea1557769053976443664b4119c34c23b146bd831f4f4d621750",
+      "truth_digest": "bd506888a375e65009010dda877fa38fd035262d6b8e877b68b20a87b5775155"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3PS7W85Z8803A44OBAR08ERKXHJT9H",
+      "scene_id": "5",
+      "difficulty": "high",
+      "reference_path_length_m": 388.0,
+      "instruction_sha256": "cd194f092aa3476b136b01692e68be764148493bea0171dd7e6e6cab9c2c2eb8",
+      "truth_digest": "00a7c887745203c90016451317e96d1cd5356c99481203d5cab5416fc1ba30c6"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3M81GAB8A9H96HRTSQB1UFBNQMGBQ1",
+      "scene_id": "10",
+      "difficulty": "medium",
+      "reference_path_length_m": 167.0,
+      "instruction_sha256": "39a732253904e7f53488ba088815bac39c7db869118a95456fd40ada88f88385",
+      "truth_digest": "7659504e48ad21965067d82043d7b470eaaf5862b227389b9a0379e42f33d570"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "3V5Q80FXI6PNB3LVBM6UGEF8O8823C",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 480.9999999999999,
+      "instruction_sha256": "29eab3f400e3a68d02faf7428bc192ef6593b6a873394a98d32d1697785050c8",
+      "truth_digest": "d25e80a82711fc4f357495081fb77234e8202245388d48a4302f10a9e5408fae"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "35LDD5557J2JE5XV6AHDC9A85YJKM2",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 385.0,
+      "instruction_sha256": "e4c5cc96e53aca076cb45431310f743ded7de92308c209a6f939c81451d11949",
+      "truth_digest": "d0d89660ff4cbc300b166f83ecc1e2cdd862436156e0609f52559177624526ea"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_unseen",
+      "episode_id": "39KFRKBFIWT2YD7ON5XHDLEOYXYOYB",
+      "scene_id": "9",
+      "difficulty": "high",
+      "reference_path_length_m": 406.0,
+      "instruction_sha256": "d535e6444da413f560b1515be83a2c72cf01f199d9c9287f6b004bac6758919a",
+      "truth_digest": "dc649cd29cdb3810a17aefedfeadbe7383e2f69afaabb40d54c98ca8cc5a7e73"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "3FE2ERCCZ668PZFNWI1Y0ULCSBHOP3",
+      "scene_id": "10",
+      "difficulty": "high",
+      "reference_path_length_m": 473.0,
+      "instruction_sha256": "cf4707ce28859cc5989ce57d8ffeee11bdf121bb6a82405f7dd9ea719b1eaf99",
+      "truth_digest": "821af0c6a0063ddcd0eba2ee37424e6bb7d1956d5e5b90694427d96a85662316"
+    },
+    {
+      "dataset": "aerial_vln",
+      "split": "val_seen",
+      "episode_id": "30LB5CDZNL8H0MPAH6XP1RR8D6VZ03",
+      "scene_id": "5",
+      "difficulty": "high",
+      "reference_path_length_m": 363.0,
+      "instruction_sha256": "b99e6aecf09ec78bc4a7aee1945caa91ed26ae7ad67f6e877b65793faf819dcd",
+      "truth_digest": "84a1d08d6dfb96eb775a8f570228507fa4a99997879324ee7488fbeff4896064"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Generated website and local Python tools.
+/site/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db

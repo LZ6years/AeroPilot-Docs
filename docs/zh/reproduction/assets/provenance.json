@@ -1,0 +1,41 @@
+{
+  "public_source_commit": "a194656862069e25d4328fc530d7bdde9bef6dec",
+  "paper": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "K": 4,
+    "B": 30,
+    "L": 3
+  },
+  "environment_source": "UAV-Flow campaign environment_586d7bd7.json",
+  "historical_environment": {
+    "torch": "2.6.0+cu126",
+    "cuda": "12.6",
+    "cuda_available": true,
+    "dependencies": {
+      "openai": "3.24.0",
+      "numpy": "2.2.6",
+      "pillow": "12.2.0",
+      "transformers": "5.13.0"
+    }
+  },
+  "effective_model_source": "UAV-Flow umbrella sample effective_model_config.json",
+  "sample_model": {
+    "model_name": "gpt-6.1-sol",
+    "api_protocol": "chat_completions",
+    "stream": true,
+    "timeout_sec": 90,
+    "reasoning_effort": ""
+  },
+  "gaps": [
+    "Full historical dependency lock differs from public requirements",
+    "Scene checksums not recovered for every experiment",
+    "Exact Table 4 ablation presets need identification",
+    "Complete AerialVLN-S main-experiment trajectories still needed to verify threshold-dependent scores"
+  ],
+  "validation": {
+    "date": "2026-11-04",
+    "live_simulation": false,
+    "full_evaluation": false
+  }
+}

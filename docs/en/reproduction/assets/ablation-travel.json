@@ -1,0 +1,1011 @@
+{
+  "source_record": "native_history_travel100_20261019/selected_cases.json",
+  "seed": 42,
+  "counts": {
+    "test_unseen_object": 21,
+    "test_seen": 47,
+    "test_unseen_map": 32
+  },
+  "cases": [
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "NYCEnvironmentMegapa__b6caef04-6db0-460b-b94c-1bd1a539dc54",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "hard",
+      "reference_path_length_m": 424.5506893048513,
+      "instruction_sha256": "9a2404509e9cc5028de175cc2050a6b7c41d03fce08e4525d2f6888812e32527",
+      "truth_digest": "d77a33ba571a28552f982eb2a20cb3254eabb349245f3ad495ed8c1bf1be4426"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "ModernCityMap__a2625ae8-d423-4708-a6d3-cc33606a7e6e",
+      "scene_id": "ModernCityMap",
+      "difficulty": "easy",
+      "reference_path_length_m": 46.9298056615821,
+      "instruction_sha256": "af7a610faee0c65ac58e6fccf7d24df7918a798965dab05f7ed5a21d387c2987",
+      "truth_digest": "d97eec76ac6432f3faffc35f1927e24f7a99798535cd1b0b66c931712838d9b8"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "Carla_Town15__cc390351-36c1-4232-bd49-358a77ed774f",
+      "scene_id": "Carla_Town15",
+      "difficulty": "hard",
+      "reference_path_length_m": 408.9591078980663,
+      "instruction_sha256": "fd86f5f27e97cfc35f6cab1aae76ce3026a7fa42ff8d1c8f049ee98c1b6dbb90",
+      "truth_digest": "ac3fc68dd1714b9460bf49f2ac09c179285ca96aaa93418a2bbf804d0671c0b8"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NYCEnvironmentMegapa__4536c7ba-fe76-4ca6-a4e9-d15aad9c1d48",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "easy",
+      "reference_path_length_m": 157.1268292175517,
+      "instruction_sha256": "05737c4abe37635cc7d2a0e1669ece2ebe497bd3ccf5a8819563bd9a143a36d0",
+      "truth_digest": "3b7cc60ddd474375222b3c001958634575ae7d569433197286995dc8bc8f42de"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town07__ed600a71-9f04-4487-8d74-2855cca594e6",
+      "scene_id": "Carla_Town07",
+      "difficulty": "easy",
+      "reference_path_length_m": 138.1878869756098,
+      "instruction_sha256": "4898767901fb21f44e5f75f7fe27dacaf4b0ea8fd2c5362387e6e327ffc8f5b0",
+      "truth_digest": "e0b685065c48cf638c2922b66135d2ba48b55850ccf0bfef76d9b92634f03ce6"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town05__b3c72bca-bc1a-4166-84d1-ea15fb05d644",
+      "scene_id": "Carla_Town05",
+      "difficulty": "hard",
+      "reference_path_length_m": 301.49721233294184,
+      "instruction_sha256": "5560e3f37d62530384ecddc7be23292014b817ba94b40e379157cf0e8cc0372d",
+      "truth_digest": "67aac87a5d23f45a93497c6f61893f0312d53796a6335a75dba040e60d86bbea"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__d1da1f26-f99a-4db7-9379-59507a80af62",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 318.8402321210345,
+      "instruction_sha256": "98f0f3d39d4faa36cdfc4ed023c6a0e9433021ae9884347ab70bec92f23401f0",
+      "truth_digest": "744f34792a8bab9292be910f11e6e061632277d5200cb90511df9136429d1033"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "TropicalIsland__2e16b5ee-675f-4300-adb1-537a85dd88e6",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 341.18776356154456,
+      "instruction_sha256": "f40d2f2ace309c315f93ecbc626453f6172dc8dcd5e3370984be6d53fbb781e6",
+      "truth_digest": "b64c3101d84dc393d40d291fbecbfde921f354b94dab6e18a01d9db9c00b7380"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__904bb822-9596-4cf1-b750-a4da7bb17148",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 203.01091618831344,
+      "instruction_sha256": "ec45f872d140f6bd01be61050344b8655018af440d9a264c0fc503540aad60ad",
+      "truth_digest": "0c33cdb1c631800c90125efaa7cb90fe7dac9589db19cf72dea64bf5bdb7d3c1"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__217a2d85-99bf-4a23-be4c-265be811953c",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 354.55513436395256,
+      "instruction_sha256": "b0ba8cf00d522fba8f75fef1d404e804edcb7febbf9453a9e13e4d3dc41d29c9",
+      "truth_digest": "3b784843a28618475cb2e0623901b89fb0dca1b3e06a707163e1f51ae618a4e6"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "TropicalIsland__c582c480-5921-4830-92f3-aa963d5cae73",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 407.42430771695126,
+      "instruction_sha256": "ac8980afc5057079ea48a19df2727eaaea3fff9e9244a339f06a49294b18428a",
+      "truth_digest": "73dbb56ec0449e9606310b10a9efb70f006c4131b747517804a54b04ebaef40b"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__d07875e1-e21d-4904-8c57-0f1aa459ea82",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 248.03041414699732,
+      "instruction_sha256": "2348e579aa023d2d270294bb6bf3f30a6afaee07f339ce3ba28dcce1a2c8c5d2",
+      "truth_digest": "d92218c9d02df4d56e3c9c4db917c1b77fdf78766e5229ac0ee43da32a171bba"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town01__5a7c4254-ad4f-4fda-a3c7-569094b61fc1",
+      "scene_id": "Carla_Town01",
+      "difficulty": "hard",
+      "reference_path_length_m": 250.1238605809994,
+      "instruction_sha256": "4e5b70035c7ca152f4eb179d8ee7418135d0eebe6c8ad85b612236dcf0644811",
+      "truth_digest": "823c28d4357bbddb2c1397c51600e369dd67abd93e36e96b07bbf130087eeac0"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "TropicalIsland__f71da99a-3a4e-45f0-b665-5eca8ca99770",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 383.194559830659,
+      "instruction_sha256": "1c81ea699ebfadc971bf46ea32d3212f8acdf46d1faaa264ed047c8298ecb418",
+      "truth_digest": "5e303d95825f7a4ce203faec4b2081b8c837cbcb5abe23beea2fb2bb6ae06b5c"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__0448609c-07ff-4af8-94c3-80cab21606cd",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 209.24645185739854,
+      "instruction_sha256": "93cf0a90415d888278e62add7b7ba6bff0744d0c428ea2a1368654e3035faf7d",
+      "truth_digest": "f2fc6c1c40bf89f4449c9be75a94561302ca01b08f1f6cd375aa310146c2997e"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town06__a1357e88-26c3-49cb-ab0f-2af174b0663d",
+      "scene_id": "Carla_Town06",
+      "difficulty": "easy",
+      "reference_path_length_m": 64.45335135668452,
+      "instruction_sha256": "05ac5eb35a5526f23f9f34d11fec44ce1b4881997b194346ceebe18839ed0301",
+      "truth_digest": "e14d3e28139f7917ba9f83e459422b96704dbc54d2d735cb83efe47f22e2eb26"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "TropicalIsland__c102803e-fcf8-4545-b637-3bb935f486b9",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 295.2038540144063,
+      "instruction_sha256": "6a03e0370365afaf479b8935c962a50847b32cedae7589ce652e4c3893a68e12",
+      "truth_digest": "f5065d6c0b672af54f5144e1ff024e5ff3f3dc49ea468a1797774f93163e1e7a"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town04__a0bb7432-3ec8-4aa5-896e-171c00275331",
+      "scene_id": "Carla_Town04",
+      "difficulty": "easy",
+      "reference_path_length_m": 193.55876948261454,
+      "instruction_sha256": "a28a283b0035fb19ebb4f2588bfa21b290ae83ac5dde9384c5189ee6d9b23008",
+      "truth_digest": "3d38d58d9c20de18922c8ada547021d3ee99f8d5436da454ab6e7be0ba86325f"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__35434164-20aa-4e2a-9e38-a2c352cded2c",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 246.40647106701013,
+      "instruction_sha256": "54c0e7342b2d5928de4a12cab123bb5c619f12ba6d7bcc6180a30c42fd402757",
+      "truth_digest": "b36e77951c4200b97855249a86f8a7b48294ab799f8365b6f11632ff85c6c1ca"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "TropicalIsland__25695454-e732-4f2d-b562-bbada4bf7288",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 397.6310606779698,
+      "instruction_sha256": "b1269793d8ac1334f627f2b1a4fb23a4fdb0f690205a3cadde4e7a3f653fc1b1",
+      "truth_digest": "153653b608d14a8b3edda3e16b9a96ad272a12f59010ebd3e27e974f3351bf4e"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__3ed026bd-76a5-4342-b9ef-4c3910945707",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 283.12583241935147,
+      "instruction_sha256": "25028c4a1d74a214a8f398f216357fed8771b66105b24a194d5c7ebd58d3ec10",
+      "truth_digest": "30f66ee0fbed4ed2e21fad2e2b540f4fefe6b29fcadcdcb0484abafebfe89d90"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__c9aa9c72-c12f-412d-96e6-d7db69e598db",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 259.689912513793,
+      "instruction_sha256": "86f3b31475bae8e7e8a87b77ff98a3544b94ba60cf8c7f76fd1e6aa8bf9d9c17",
+      "truth_digest": "15ee2ccd5fd01c2a0d3f7ce98196134cb4d224188315d9bd56b95bd391852db5"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NYCEnvironmentMegapa__dd5dcabf-30b2-4c61-8bcd-c03fa9e47bfd",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "hard",
+      "reference_path_length_m": 368.0521510602368,
+      "instruction_sha256": "f013f2e690500e1a18c8657d8ae91185ff5a13fa7242a4172f5a6f4785869719",
+      "truth_digest": "873e8d458f1de08af48908263f913c35a0e7441a02a2c826f1bc8d00699132e0"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__47c63201-0348-4ba1-b5a4-a1a7ec0aabdb",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 141.9932939550608,
+      "instruction_sha256": "42b53b2d5d4499b72a6b19d732de901c8d424a0535205f119476ad4b908ca0e8",
+      "truth_digest": "39b8bf8fa5010af914a56cd6e612764cbe7ad37b5116c822a0fed33ce899c313"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NYCEnvironmentMegapa__322d8969-8005-49d9-b654-e433cd68fbba",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "easy",
+      "reference_path_length_m": 217.0989644452596,
+      "instruction_sha256": "af7c09f3e43ac5a9f85a95bd3737a3cc0ced8e270445cd2459fb9afb8f3f31b6",
+      "truth_digest": "90ea3304bfc18ee6093cd59e89cd03a40933178f4c862194bafae6ad775436fd"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town10HD__5f3f6563-075b-46ba-bbd7-5397e2c36632",
+      "scene_id": "Carla_Town10HD",
+      "difficulty": "easy",
+      "reference_path_length_m": 68.18546047474335,
+      "instruction_sha256": "22bbda413aa7c874fc6d1e233c24c11e28bb2928ce7b20b663242ae76c8076ab",
+      "truth_digest": "6020f61fc8b04816f20fc84694b59892a7cb7258d97814b0e11eb55c88e4f472"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town10HD__5e64310d-1177-471a-83a6-1118c61e1f04",
+      "scene_id": "Carla_Town10HD",
+      "difficulty": "easy",
+      "reference_path_length_m": 80.9419352900709,
+      "instruction_sha256": "d596813cdc7aaca914a8bab6bb6ec8f9144ffb16a13682da3005583e38763d01",
+      "truth_digest": "07c0e58a10d0610b5796c38e0323f243bd9117825dfe6eabb841c18a6ca6b5e7"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town01__39b3a13a-c82c-4ab2-a25a-40ff66a0ad36",
+      "scene_id": "Carla_Town01",
+      "difficulty": "easy",
+      "reference_path_length_m": 132.54171519457057,
+      "instruction_sha256": "fd4fc776969fb840f583816419e6b771aabbed277930177e7171e739139095e9",
+      "truth_digest": "1d69bed089486a3db803dc4ba63040b7a9ee6b93bb78c2a9b6570f3153962762"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "TropicalIsland__b2665c19-3db6-45ff-be2d-795004aaeb5b",
+      "scene_id": "TropicalIsland",
+      "difficulty": "easy",
+      "reference_path_length_m": 249.83115290521286,
+      "instruction_sha256": "62f91fadb41cc73f23f14080e2b51b09bfe71fcdfc294b099c7f8ced40521683",
+      "truth_digest": "adc47acbba96b0cdf498006291826618f2fde224b79e91d2220023a2eb99d911"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "TropicalIsland__de1e55ce-5186-4cb9-a664-a0fbd31314d0",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 327.45403234359776,
+      "instruction_sha256": "853946a12d422b54f2b4b0604efeb6e3e2cbf21a1cd5f76611cc9d290c7a2820",
+      "truth_digest": "5d79e78e26ed2e4d406df8c968e9f1208dd188e9dbc4f41ece10205175ee8996"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__d7b47e5b-3774-45ce-a098-9df002b1677d",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 184.63991999304355,
+      "instruction_sha256": "3fdee314d7297ea9df2d755aaed4ee43837b2582631dd70aa7ea0286909b70a2",
+      "truth_digest": "a064ed414f2a9d62e20158aca15c942d8c33d63aec8ee3bcb78443642fdb9d3b"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "Carla_Town15__a052186b-3e22-4b51-87ce-43f15d0527c1",
+      "scene_id": "Carla_Town15",
+      "difficulty": "hard",
+      "reference_path_length_m": 428.3373578395722,
+      "instruction_sha256": "0629daddd82c9754b46f62dabd0942abc8e55c8797560906a9aaf67e034c6598",
+      "truth_digest": "209e33935ef49a27f76e73f505051df3b93f00130afc0455b29a6d09d8ec8575"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NYCEnvironmentMegapa__c3f9fc36-7c55-4a48-8213-5adce9b35b12",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "easy",
+      "reference_path_length_m": 12.636361619627538,
+      "instruction_sha256": "e7d83f61b34b74e5f29a5e4b9e58d9284a8bbb9a4dbc6027f1ae7e5cb70435db",
+      "truth_digest": "b55c1203f66662433f9ec3aba89a563f29cf1a38d3747f1cec4af481ecea9385"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__a7620545-eafe-44e2-9ccf-7cc301516451",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 217.3549528892543,
+      "instruction_sha256": "62288b3353d6441b1acbc16d948346f096b0526dfb2aa5112d933f422a3c33aa",
+      "truth_digest": "58ec686bc893ec34d734323dc16c324886d283e574f7ecb8c31d91d8f549e875"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__3274c860-6c0c-4a9e-af7d-3ba686d2114e",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 322.3883146046126,
+      "instruction_sha256": "13f97c1e6de34d5b7c241bef2d4f3290beb73efa82b850c831a93aceb8ee2752",
+      "truth_digest": "c79ba8e5cba35fa8fa35c542217883e7dd7dd3f9ef7a4736e9fdaecf9c6084a4"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town15__484d1e6e-4eaf-48dd-809d-d2c4f32e0af8",
+      "scene_id": "Carla_Town15",
+      "difficulty": "hard",
+      "reference_path_length_m": 412.3317903459865,
+      "instruction_sha256": "f765fad5903be644c9eb949d67eb419c2e40becc39df6f98af3cc6280e727601",
+      "truth_digest": "dec8b2fe256ebe2beac6589f85b66a6187ca5abc519c8c9addcce82cc5acea50"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NewYorkCity__6b9d10a5-7129-4fdc-9398-e8a04f7f97e4",
+      "scene_id": "NewYorkCity",
+      "difficulty": "easy",
+      "reference_path_length_m": 154.9779386101466,
+      "instruction_sha256": "770f5178ffa3bb178b456d7c65304adced873e797a2ef958518d5899ac80c4d0",
+      "truth_digest": "9fbe18619ec9badaa55f80aeb317213104c832e4e0c67023dfda913bca86bf58"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__b69088ac-2474-45a5-bb4b-e9f63340f3bf",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 260.0529095229523,
+      "instruction_sha256": "c84d684ce2b3d3adb439197c17da0f692625205dc76fcd580980c30cc798faff",
+      "truth_digest": "4da8f4e75579184382fb552023cd6732b8fcd0b8750bc3da20a06b56903c9a9b"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town04__2bf2c152-c70b-4dcc-bdb7-203cfe94bf7e",
+      "scene_id": "Carla_Town04",
+      "difficulty": "hard",
+      "reference_path_length_m": 402.2127730161768,
+      "instruction_sha256": "d1a086c7aee70298e9bacf200ebbb7343c6c57eaaab6dd3fa98cfb5afcad01a9",
+      "truth_digest": "6eb3cd0af6060858b0357513dbb467a456054cc733f87a03671bdf5576dabaaf"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "Carla_Town04__25e4965d-9fe5-4429-a177-d5dc09a92004",
+      "scene_id": "Carla_Town04",
+      "difficulty": "easy",
+      "reference_path_length_m": 225.54657022314157,
+      "instruction_sha256": "689acad91f0a5f036ed6d4011cf710cbdd6ae4b16885bedcf456499db38372b0",
+      "truth_digest": "ae515129dc91a211d9c263305b2d0808a39c347a2c3984495cb4e5bfe9c1a38c"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__51119e7b-7348-4163-a2ab-aad49064b79b",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 131.8492211636631,
+      "instruction_sha256": "3da919de8135d5e299e051c7753e1c2434bf649c34879ac80dfbe8d11dbb5457",
+      "truth_digest": "cc7d855ec650ab89461c815a37e3d5766ffa194bd494c584c09bc6f27461906d"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town07__3d4673db-c4c7-4c3d-a7f2-b2ea02260f48",
+      "scene_id": "Carla_Town07",
+      "difficulty": "easy",
+      "reference_path_length_m": 66.65431277044344,
+      "instruction_sha256": "ad248c9ec687fef3840f39b974bb04b67bdcfccd11139c37b58dab5f168c35df",
+      "truth_digest": "22e10d799e66767da93da40eae141ad49c3ba0d6edd4b81eaa0e15c7032dd394"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "TropicalIsland__fa8b8add-bc25-4b0b-bc44-0c83c089e1ab",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 434.07880393037465,
+      "instruction_sha256": "f94881c22e69166f49c81cf886067c658e637026eab1c33824c3a26123ce1aba",
+      "truth_digest": "2003dd5d33bcf334535c6a1a4792d36405260d51e6eaee6e12c9e95c573d515b"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NewYorkCity__3852007f-d14c-46c1-87ed-58acfc135c08",
+      "scene_id": "NewYorkCity",
+      "difficulty": "easy",
+      "reference_path_length_m": 209.30462971129262,
+      "instruction_sha256": "c38277abaa9d00fd5ec3470b3e173a133296da4003860414cf509fe7410190c4",
+      "truth_digest": "599f5db2cfcbc1370ba63ae4c052021071a4e7a2ff125ebb4636556394f0c6e8"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town01__aa137a79-c5b8-41b3-b4f8-2532767cdd85",
+      "scene_id": "Carla_Town01",
+      "difficulty": "easy",
+      "reference_path_length_m": 186.28547469617598,
+      "instruction_sha256": "6c6bbc008a510fead5fd8f834c18e3c5c131cb1711633063947b1c35cba56b8d",
+      "truth_digest": "98484335702e7efbbaced09db8fcfc7c952b44ffd1f81ce06bc2fd03bb088ab7"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NYCEnvironmentMegapa__c208aa4f-d935-43f7-9d69-e65f2aed7e41",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "hard",
+      "reference_path_length_m": 426.25878640388976,
+      "instruction_sha256": "b7d85900ade9001f0261350418ca6146b397ed4a5e952f85afabee480a04e266",
+      "truth_digest": "2585f9365c4f32e496f657d55124edc8cff40c57619f539e2773ca3b600388ff"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town06__a9d251c3-b478-4d38-808b-d013a745ae3a",
+      "scene_id": "Carla_Town06",
+      "difficulty": "hard",
+      "reference_path_length_m": 932.227567706202,
+      "instruction_sha256": "3f02f2175b401c95c679355bbe50a2b53b0652bc45dc5d29f9a957d0243786a2",
+      "truth_digest": "5e360a1fe62a44d12a35d97fbddf8116e781d8a2e29704d1d5755dea432ced09"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town01__dc3f19af-837c-4cb5-ac58-73fb3f04786b",
+      "scene_id": "Carla_Town01",
+      "difficulty": "hard",
+      "reference_path_length_m": 394.51442217779964,
+      "instruction_sha256": "92f7b2d234172ec89c312b003a9fa0149ed11d4cf62f701c425ee1fcd20a873b",
+      "truth_digest": "f786b5adc37ebafaec63b54709446c57f61c310b03e744804ad9deff2b22056a"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town07__8c67edf9-2fad-42b4-b4f6-8e8884304766",
+      "scene_id": "Carla_Town07",
+      "difficulty": "easy",
+      "reference_path_length_m": 147.591076756912,
+      "instruction_sha256": "c1f317220766c98304de77aa087fc7ce2130c4864f6e3f2ec54debbcf544a91b",
+      "truth_digest": "f59721a64ce2501dea7863ce63b931069d1b086f08d5a3017949401d4902baea"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__fb6be330-2340-463d-9cbe-01c18ce8d5b7",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 313.95249356286536,
+      "instruction_sha256": "5422b536e2a87f84b52c8dd433f4073137ccb81d3354e33881c60ca3e7e57360",
+      "truth_digest": "7e813040d328984d2d24248ffae3b3fa85aadb84bc41b582c45c47480b060c71"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__bae8f46c-3168-4f6d-b085-3156d09f2f2c",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 188.0951073576099,
+      "instruction_sha256": "98095a08938cb8cee207bbae142bd916067e27c78bc08d29c8f6045366bf914c",
+      "truth_digest": "15144f706878bd8412c64d4075b2a3a1755b587ef6e6b24e9cfb214c3fced0d8"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town10HD__53e4e305-2f7f-46ef-ad07-554ba86b380f",
+      "scene_id": "Carla_Town10HD",
+      "difficulty": "easy",
+      "reference_path_length_m": 23.502984717375377,
+      "instruction_sha256": "07c125456fa411a709c6b08a8582b131a0f7a6dd82983cd4cd8d4a7ea9d67961",
+      "truth_digest": "7e13be506901830f37a0fef3b1647d1622225a6857743ccbaa5bba6f687705cf"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__8213fd7b-e1bf-45fe-af99-2d739c2a1f2b",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 143.17587838833794,
+      "instruction_sha256": "d29604ad1eaadcf34565241b6dca15647eb9fb8aba34b0a7a85834661f8f6291",
+      "truth_digest": "56ed058882364f4ae82e521da06707fe39c79b5fa57d31bbb6b4b525996eb3e4"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "Carla_Town06__fd4de4fa-5858-4651-8423-d86096139367",
+      "scene_id": "Carla_Town06",
+      "difficulty": "easy",
+      "reference_path_length_m": 223.418849501243,
+      "instruction_sha256": "8681ca9a9fe8aeef6871e0cec8b1b3c82f559c5355408e4f07c848b53296c082",
+      "truth_digest": "d26c5f8ede5dd61c2b048a0dd2b2ff0003362cbb5bc4f4b9de3a96343c7963ef"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "TropicalIsland__41375d98-e97f-403c-bb78-8f839c5008ed",
+      "scene_id": "TropicalIsland",
+      "difficulty": "easy",
+      "reference_path_length_m": 177.2466442328774,
+      "instruction_sha256": "ea0b357cce058827fcafedff114aef704b3c28b15c3608ab9e554b4ab94b12e5",
+      "truth_digest": "cad3c55bacd457f1196123d9e72b92dcf7fd471ac400fbaf83d3aa9b2ebf3c9b"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__7b2b37c4-3dd2-47d7-898e-e1c30005400b",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 347.7456505730888,
+      "instruction_sha256": "8d23989bd7d3ffbaec926bd23ead34ae45ce637d81ecc3d1ddba531dedcaa068",
+      "truth_digest": "019e51d11405054e0dd6c0d065349240bc2757b9e3513305ca236b3047b8120d"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "Carla_Town04__824ef6fc-8f4c-475a-82fd-1f1711912c31",
+      "scene_id": "Carla_Town04",
+      "difficulty": "easy",
+      "reference_path_length_m": 214.0699099308835,
+      "instruction_sha256": "ae877a3d73754c791e2f47f49aaf17727e63b6de6de4f18e511889b3e23f2ba8",
+      "truth_digest": "8946a0fdfef65443d827f450974f3dc29275d12fc26dff494bc9a31626ea6379"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NYCEnvironmentMegapa__e4130e15-4b5d-4c68-80ac-d236d3d92aea",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "hard",
+      "reference_path_length_m": 380.48186372405985,
+      "instruction_sha256": "aab3950d52909de2198baa95b4f0697b71ef91b1425910b2395771242fe2bd24",
+      "truth_digest": "98e949cb65c5dd4f5a323f38944c40a28b1f4dafb03dde957934f15ce2b46fd9"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "TropicalIsland__af445fa3-bcfc-44ed-b1c3-bfbfd429fcfe",
+      "scene_id": "TropicalIsland",
+      "difficulty": "easy",
+      "reference_path_length_m": 181.7723036939268,
+      "instruction_sha256": "cf5ed4c966f9c5172304cfc133017e28ffc60f71cc51406b13a9743f98f555b2",
+      "truth_digest": "ab23214bf2bf38560a96df6327d58c988161ec4bf2edf2f825ec08bb7c076083"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "TropicalIsland__d30b49d2-215a-493e-ae64-3adec62fda36",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 311.8738187949935,
+      "instruction_sha256": "08018c071339f70296539c49a30ee9ded583cd0e27961a5ce44536cf0bb20f3f",
+      "truth_digest": "ec2519935146742f4534f52dab32f1ddbaf4d2fa67ca67b7b2fd2d0726fef41f"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NYCEnvironmentMegapa__8f829947-acd0-4036-bac0-55b745d06f70",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "hard",
+      "reference_path_length_m": 541.314160496655,
+      "instruction_sha256": "651c472992e983f9567a2358c212599fa741b616ef5718eefeda23d1e1aade78",
+      "truth_digest": "b92de249e3511e7347105a3973a1cb6fd46ef737df854e7f71b78d2fac70d9e4"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__b40bd927-c477-4603-a0b3-c23d9c4839ed",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 285.1027650073443,
+      "instruction_sha256": "bd7bb383ae54f48521cdca4d60a3b4b2ad454d46e2250fff6b8a0d1863c84e10",
+      "truth_digest": "d0a3a3a58653228dfad9019fecbdf76f9f69d1a386e65711d16568bc53bff509"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town04__bd0e3674-84fa-440f-9627-7805c55f7ea8",
+      "scene_id": "Carla_Town04",
+      "difficulty": "easy",
+      "reference_path_length_m": 116.18491832853529,
+      "instruction_sha256": "f69bbe3f3c89fc9bede010d079db16e0aad5ccf2b5050367bd4ba406fd3bf591",
+      "truth_digest": "47b5ee7fad583380bfeceb54841d7a5a0cd759875b51374a2316fc654686b27d"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__618546b2-5dcc-4b3d-8d61-d71eaf2c8b5c",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 296.3626355754449,
+      "instruction_sha256": "022c2fb3833ff1d7edec96f475c2b9f24112473e01e01be38323f263466a0460",
+      "truth_digest": "d4310c5baf33dcb4f6c0d8c1c9ebee3e4effc0654302434afb3b6b76ee9df869"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NewYorkCity__8cf65045-ce3a-4248-b92b-5dbed9fdab62",
+      "scene_id": "NewYorkCity",
+      "difficulty": "hard",
+      "reference_path_length_m": 401.86555422179356,
+      "instruction_sha256": "9c0bc38db61ddb1cacbf58a65b8d2a37a96662f7bfb637225eaf1a2023588b48",
+      "truth_digest": "e9e147613dfc641accab521118fe789df4c2fd2d8f63fb5735bd3bf5dc817a22"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__db43c425-795b-4809-9636-6abf6bc563af",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 118.12132060662285,
+      "instruction_sha256": "f42937f6e4e93f0cbf756e3c6baca876e56d5e18e37ce435af638008ace9a392",
+      "truth_digest": "a44f1257a63815364858dd4f6ddc42b1a1d4a2ea02a04a14be8935b327f96f56"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "TropicalIsland__c2fad0f9-61a9-4d2c-b6a8-988e82d938c6",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 474.6171477174254,
+      "instruction_sha256": "99457ddf400633ee684869c189e54f0eef5e3401437c02723c507e1a638824d2",
+      "truth_digest": "2903509056118951e25b8044def4c77d27b9e7b68aa7f127c2336cb94ac08ed7"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NYCEnvironmentMegapa__f69693c6-bf6e-4d27-a349-6c9726e93053",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "hard",
+      "reference_path_length_m": 347.69058216435195,
+      "instruction_sha256": "937b757d02013f37613b476d8e00b7de1864592563ad1443a28eb180c190cdbd",
+      "truth_digest": "8366546544bca880cc75841d12ef0c701bc4527dd93cf0a17bb273e8776870e5"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__e9d1f2c7-63a5-47f6-a7e1-d5bd830a77d3",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 167.66095972302327,
+      "instruction_sha256": "e78a5f14ed340e818d0b9bb5abb72bb33518ccdb1c1bc2a69ba45c69ab44097d",
+      "truth_digest": "84623e86fc623ccaa70a18cd15c32cdccc180753b1bd707168134ff7e034ac95"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "ModernCityMap__44f9a56c-df6f-4c24-88cf-cd6d65118733",
+      "scene_id": "ModernCityMap",
+      "difficulty": "easy",
+      "reference_path_length_m": 105.7441489214735,
+      "instruction_sha256": "8da90afe4e9249938b088cd9672e4b31fdf8d890c22986c5f0601aeae8ce7840",
+      "truth_digest": "962ef04edbeb9d201af0bf17ffd8e73a770a24df028b3caacb7a8667c435edfc"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "ModernCityMap__928aab24-5ec5-45f3-8a86-675dad1d2006",
+      "scene_id": "ModernCityMap",
+      "difficulty": "easy",
+      "reference_path_length_m": 118.47805252981436,
+      "instruction_sha256": "e4ce7525172af445763616cf05b57f1323e54b35d91efc617f7f88997afdc508",
+      "truth_digest": "8789063733d18f8052f34da2c68694380ecf8e348d3ccc4f316e181018df09c1"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "TropicalIsland__3ee37aa8-c36b-4a92-a369-8c1750f4eaa9",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 399.9417093736728,
+      "instruction_sha256": "ecc67c92611ac83fe9c4418bfcf639ce00616a37ae45950b06949e3bd9e56439",
+      "truth_digest": "48514d47c0d233c8744ca12c0ee6bbb2c3c2eebaa52c222363c817a243c2bb78"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__31a9c84b-7583-4b16-8663-6c3c0eb9c4e7",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 197.14163236912742,
+      "instruction_sha256": "992bc4ab684320862360aa9cd1228986bac94ced83f972e378b07e53280c2aa4",
+      "truth_digest": "89de7237597aac7b7868cdb4d8e7b75279f5753bdaa152b122a44f91e74578e7"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "TropicalIsland__4ff1b47e-0fae-4842-badd-49767f19fba8",
+      "scene_id": "TropicalIsland",
+      "difficulty": "easy",
+      "reference_path_length_m": 190.00038448186672,
+      "instruction_sha256": "f4b052150389de60740ebd40d6c0a22a0e4e74bfd86de59008d24b38bb278cc0",
+      "truth_digest": "a6ea6770ab3d36ee205c82cf7dc96b6ead4448eed08f6b4f60c1ac82878ff675"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__bd377ed0-a07a-4531-ae5a-84151272008d",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 165.9818964460842,
+      "instruction_sha256": "b0bf55dd8566b1979f48bd510fb4f38d589465d2db0e93e7903c63a685dbcda6",
+      "truth_digest": "62cc0e202e95c80fcc5fed1582efa70e11e232939c61a922bf1d06b89fd0c47f"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__072f5f08-ab6c-43de-963b-c5a52b1939c1",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 245.4043491870503,
+      "instruction_sha256": "be88e17e2763b15c6f4244c5280c1ba8e0d802be533c28b20277b0946cae64b7",
+      "truth_digest": "45c278566a5cade0dac89f34d563a8a65c28d8c1ca010d8528d87a26bb914dce"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town05__0a20bf13-3d61-4a1a-8e3e-84bab68e1eea",
+      "scene_id": "Carla_Town05",
+      "difficulty": "hard",
+      "reference_path_length_m": 264.0929954684964,
+      "instruction_sha256": "01cfa2b4089e2dd4751deae267fc0397cff131abab03ecfa1aab5dbb7d717cbc",
+      "truth_digest": "ebdc3712aec681ca0b5c68029e26a1f2062591d6c313ca8202dff49a273b8189"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NewYorkCity__ddf06a54-7df9-4326-af84-bc8afd128923",
+      "scene_id": "NewYorkCity",
+      "difficulty": "hard",
+      "reference_path_length_m": 262.2676515868418,
+      "instruction_sha256": "15dfbd369cfe018795ca42f6b0ff6068e159907c1f7eaba5e93e638c10595990",
+      "truth_digest": "97f096fa59bde3692d748cd937ae39a2f0913a52310acc189d183619f78ab04f"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town15__472c11f9-4d2e-40e6-8777-4f5acaf114b2",
+      "scene_id": "Carla_Town15",
+      "difficulty": "easy",
+      "reference_path_length_m": 231.75304344903603,
+      "instruction_sha256": "13fbd7a82ccb4cc823b2900df0e3026f6980ec54eb04b32a59fa2d83a7d3ff56",
+      "truth_digest": "b13e71d2471c60fa266c4fdd2b01ca4dca1282fad79a3b16daa1613abc9fd6fb"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "NewYorkCity__ceb2fea0-7131-4e0c-9c6c-9b39c71f69e3",
+      "scene_id": "NewYorkCity",
+      "difficulty": "easy",
+      "reference_path_length_m": 103.98295068586499,
+      "instruction_sha256": "1ffd7ec72680f39b00946862f72a3e053b09db069425149c3e15f6cf3b72a034",
+      "truth_digest": "6f86718cd17d9ca99702247e3ac5c6055b8bb134e0dea35ddbf1525a37a755be"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "NYCEnvironmentMegapa__7a2c0c0e-1aad-4311-99cb-29128ef040b4",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "hard",
+      "reference_path_length_m": 509.37609108491995,
+      "instruction_sha256": "7c0dcc993635fed242acea5c0d07e1bf23410e8692134d38b9f041e4688dbae5",
+      "truth_digest": "cf29d51026b6ddb992e655ad87ed222b09b8d11e3e933b5070b911e09af84ce4"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "NYCEnvironmentMegapa__d7d67ac2-efcc-4b56-ab15-98a27b2f4a5e",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "easy",
+      "reference_path_length_m": 154.19408705559684,
+      "instruction_sha256": "694b9e59d3cd7932f895cc1e9d5d638d14cadda27c34095860f6bb8612fe586c",
+      "truth_digest": "c698494cf758233f064f3fff7ec1e5c04908153b8ae059a083c72832dfa224a1"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__cd91f538-03d6-4272-9f46-582e0e6135a8",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 332.33025583847274,
+      "instruction_sha256": "ba76d23c37a376113429f01764ed2cc639681e91b104883aedcd8f32677ec40b",
+      "truth_digest": "23303f3fddd2c12ed2270001fd306b5bb58074cbf9db43e8479856bee1faec51"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "NewYorkCity__0a030279-62f9-49e2-932d-62a0921159f1",
+      "scene_id": "NewYorkCity",
+      "difficulty": "easy",
+      "reference_path_length_m": 194.84839127525512,
+      "instruction_sha256": "4508e2a2e286ae0388479e4d81db201f0cde4b168b157ddeaac469551924f3ad",
+      "truth_digest": "c33c5fdba593f20ec22363be3641cb109d9851037b3c615b52ad8bf92b241d52"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__f6f96b05-6aa6-42a6-bc61-d2b7fead9f11",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 184.42897700764615,
+      "instruction_sha256": "437df814f3460b925397eb1f42e2888c5d203083b829cafdc1d29ba95e8f1d00",
+      "truth_digest": "f629d0b19b452973586bdc9636f098d41f707bf60561800c9ae6d2f535e94ee1"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town06__a23fae28-3cae-4395-a247-0ab4e693bd8b",
+      "scene_id": "Carla_Town06",
+      "difficulty": "easy",
+      "reference_path_length_m": 189.4340319888225,
+      "instruction_sha256": "4fbe3901aabca8c446e78f779131b900ef78b39f3c65d1fa394fa54b355743e9",
+      "truth_digest": "e4781550154909cbfbbc8728a5754bcff86e35d4312d715b817f53485269aaf5"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town15__682fd11e-76ef-4bca-8779-8d906c2e237f",
+      "scene_id": "Carla_Town15",
+      "difficulty": "easy",
+      "reference_path_length_m": 95.69946953496975,
+      "instruction_sha256": "3f3555b2a1d4c10072d4d712ba91bffb293da8cc7261f52362573270d98c8a56",
+      "truth_digest": "2f22c0078c7a932689453dee9f35c7684e4af8996dcc672ed8c436bc6dcaeb38"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "TropicalIsland__56e7872e-8dc6-4b9a-93d1-ca684c4191e7",
+      "scene_id": "TropicalIsland",
+      "difficulty": "hard",
+      "reference_path_length_m": 317.02676514779256,
+      "instruction_sha256": "9797206bba74fee0356c9097f9938d5e058d8aa031fe797a6910de238de98996",
+      "truth_digest": "c1074e628081ad45b5b6b5621ab2c75827410037fcacd8396f05a91dee68e0bc"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__aa59dbc4-d1f3-4b5c-888c-64cc1d43f5ff",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 375.74713062211765,
+      "instruction_sha256": "6e3a35a901e414130f3b7ed5960a34cdd1dbd8c4608f293fe874d0487be12d47",
+      "truth_digest": "56fe832c595a8f532da1f40fecd439afcfe3ae67c083b7d7a16c1a6038ecaa9a"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town06__e0c68618-7e04-47a5-8e2f-59a672cdbed8",
+      "scene_id": "Carla_Town06",
+      "difficulty": "hard",
+      "reference_path_length_m": 353.4621105559393,
+      "instruction_sha256": "fa6462392daffac8f82d0264c2d53c209facd15f85e38b3fd16bb47288228f85",
+      "truth_digest": "60f39b4f367a12e31074c39ba85bad1f1ab7935c4703ace523f3ce428ad4fe04"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "Carla_Town15__528c9bef-c2a5-4b22-8a3e-c1e6fe246d56",
+      "scene_id": "Carla_Town15",
+      "difficulty": "hard",
+      "reference_path_length_m": 290.929280391046,
+      "instruction_sha256": "ee29114d519cbc41a5c8283e5c915172f2b7688efca503ed1a8ce28d85ca0436",
+      "truth_digest": "71623f1aaff39b386e0f387329ee9a39a93dfd0e3a5b930a13ab08681cd71e63"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__fab63ee6-3eac-4ccd-883f-af25dac9884b",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 241.16236298530694,
+      "instruction_sha256": "310e6fffac14896217b0e6076cc00a6f70dd77d711c225b890fa9580cf2aa6c4",
+      "truth_digest": "a2646a9d0f9e706ffcea36128102e220f5b20d1597f90200e0fee9d7fb0a1eec"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "NYCEnvironmentMegapa__091ea1cd-9fc9-4f52-9b9f-e025113bb324",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "hard",
+      "reference_path_length_m": 429.7156288783531,
+      "instruction_sha256": "9431ff5c6b7505e138c1f4cff12ffcc703e8e752d4fcae4f360d88bd4ce043dc",
+      "truth_digest": "9a8124cfd590591f326549ef5c3baea0c0b096bd70fe1fe2e1d651ff52c8320a"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town07__f8c32695-22f0-4323-97d5-6fab41b84729",
+      "scene_id": "Carla_Town07",
+      "difficulty": "easy",
+      "reference_path_length_m": 148.57799071427928,
+      "instruction_sha256": "2a8acf7845cf6bcc0854287962ebcc2e2fc114d58f7bbf04af1d1bd4b39d047e",
+      "truth_digest": "a5aaa4d979c2d9285e59e21b3cca5b42fe79a814e0255c91afd3e13de169e993"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__79415ebb-1a73-4f16-ba28-c3816ca7ece2",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 200.66467972244092,
+      "instruction_sha256": "9338e3d90dd8c33479e10860de675d0e98fa9f1baa459aab2bae3f808e891770",
+      "truth_digest": "a986e1c07dbe4a3750770fffb4702f3a57de57b032634b75b73ba02aedb5bc92"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_seen",
+      "episode_id": "Carla_Town04__b51327c7-94f9-4d53-9e31-d3d67c208438",
+      "scene_id": "Carla_Town04",
+      "difficulty": "hard",
+      "reference_path_length_m": 343.3789996761762,
+      "instruction_sha256": "e37deebdca62ce7859f7ca27cd3c10452f81dade40765f794b7797555a7b985a",
+      "truth_digest": "f5a47a7ca482ddf42bc21d46f102cc71475aa6f1d47b213fc3548f45c658954f"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__311268ba-60cc-462e-900f-04dd75c0705c",
+      "scene_id": "ModularPark",
+      "difficulty": "hard",
+      "reference_path_length_m": 252.58280371111834,
+      "instruction_sha256": "83ff6d0abecc7743f93e41e5fb86b93ef42699efbef56ffcf69fd468301d0cf0",
+      "truth_digest": "070fcda9892918a9c4900eac5d6d6c784ed53ba0c0fb4d397844c27ec523aa78"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "NYCEnvironmentMegapa__78ad16af-4e0f-43fd-ae1a-490154581a39",
+      "scene_id": "NYCEnvironmentMegapa",
+      "difficulty": "hard",
+      "reference_path_length_m": 268.6842701882973,
+      "instruction_sha256": "026ccf6e42830a3643e1aff34ae664d31e709b747b585c51ba16a54bfaced404",
+      "truth_digest": "216ffabf364a8ab6c3dac4f36166df26f84a358cd194668e93ec0fc9d0838328"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_object",
+      "episode_id": "Carla_Town15__13ae935c-b129-48d3-b52c-9373ed93d5e8",
+      "scene_id": "Carla_Town15",
+      "difficulty": "hard",
+      "reference_path_length_m": 283.3028614136636,
+      "instruction_sha256": "b5a271efb4813742e6b1c5ff430196775f0e384d9038af760dc67a1ee03f2e4c",
+      "truth_digest": "4481f45ccd43f24e8ab4c6b2da7924fffcac605d06696e983bfbc6580f8666c7"
+    },
+    {
+      "dataset": "travel_uav",
+      "split": "test_unseen_map",
+      "episode_id": "ModularPark__7fab7702-02b8-48b6-9bb4-ec3c31f838df",
+      "scene_id": "ModularPark",
+      "difficulty": "easy",
+      "reference_path_length_m": 201.7657934530854,
+      "instruction_sha256": "60a1a9fd98cdbdc2c751fde7387165be3c3e44fab5ee98472be2f42ce73ed358",
+      "truth_digest": "761cb95cc4a4760e0023afa8f6ba47c09454d2a70822145a537406950c0f6daf"
+    }
+  ]
+}

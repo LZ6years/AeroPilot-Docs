@@ -1,0 +1,21 @@
+<!doctype html><html lang="{{ 'zh-CN' if config.extra.language=='zh' else 'en' }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{page.title}} · AeroPilot Docs</title><link rel="stylesheet" href="{{ 'assets/guide.css'|url }}"><link rel="icon" href="{{ 'assets/mark.png'|url }}"></head>
+{% set zh = config.extra.language=='zh' %}{% set other = ('../' ~ config.extra.alternate ~ '/' ~ page.url) if page else ('../' ~ config.extra.alternate ~ '/') %}
+<body><a class="skip" href="#content">{{'跳至正文' if zh else 'Skip to article'}}</a>
+<header><div class="head"><a class="brand" href="{{ '../../'|url }}"><img src="{{ 'assets/mark.png'|url }}" alt="">AeroPilot</a><span class="headtag">DOCS</span><button type="button" id="menu-open" aria-controls="menu-drawer" aria-haspopup="dialog">{{"目录" if zh else "Contents"}}</button><a class="lang" href="{{ other|url }}" hreflang="{{config.extra.alternate}}">{{'English' if zh else '简体中文'}}</a></div></header><dialog id="menu-drawer" aria-labelledby="drawer-title"><div class="drawer-head"><strong id="drawer-title">{{'文档目录' if zh else 'Guide contents'}}</strong><button type="button" id="menu-close">{{'关闭' if zh else 'Close'}}</button></div><div id="drawer-slot"></div></dialog>
+<div class="layout"><aside id="desktop-slot"><nav id="guide-tree" aria-label="{{'文档目录' if zh else 'Guide contents'}}">{% macro branch(items) %}{% for item in items %}{% if item.children %}<details open data-group="{{ item.children[0].url or 'overview' }}"><summary>{{item.title}}</summary><div class="branch">{{branch(item.children)}}</div></details>{% else %}<a href="{{item.url|url}}" {% if item.active %}aria-current="page"{% endif %}>{{item.title}}</a>{% endif %}{% endfor %}{% endmacro %}{{branch(nav)}}</nav></aside>
+<main id="content"><div class="crumb"><a href="{{ nav.homepage.url|url }}">Docs</a>{% for group in page.ancestors|reverse %}　/　{{group.title}}{% endfor %}　/　{{page.title}}</div><article>{{page.content}}</article><div class="pages">{% if page.previous_page %}<a href="{{ page.previous_page.url|url }}">← {{ page.previous_page.title }}</a>{% endif %}{% if page.next_page %}<a href="{{page.next_page.url|url}}">{{page.next_page.title}} →</a>{% endif %}</div></main><nav class="toc" aria-label="{{'本章内容' if zh else 'Chapter contents'}}"><small>{{'本章内容' if zh else 'ON THIS PAGE'}}</small><div class="section-links"></div></nav></div><footer><span>AeroPilot Docs</span><a href="{{config.repo_url}}">GitHub ↗</a></footer><script>
+const media = matchMedia('(max-width:720px)');
+const drawer = document.getElementById('menu-drawer');
+const opener = document.getElementById('menu-open');
+const tree = document.getElementById('guide-tree');
+function placeNavigation(){
+  if (!media.matches && drawer.open) drawer.close();
+  document.getElementById(media.matches ? 'drawer-slot' : 'desktop-slot').append(tree);
+}
+placeNavigation();
+media.addEventListener('change', placeNavigation);
+opener.onclick = () => { drawer.showModal(); document.getElementById('menu-close').focus(); };
+document.getElementById('menu-close').onclick = () => drawer.close();
+drawer.onclick = event => { if (event.target === drawer && event.clientX >= drawer.getBoundingClientRect().right) drawer.close(); };
+drawer.onclose = () => { if(media.matches) opener.focus(); };
+</script><script src="{{ 'assets/chapter.js'|url }}"></script></body></html>

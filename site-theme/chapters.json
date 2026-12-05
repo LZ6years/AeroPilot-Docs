@@ -1,0 +1,107 @@
+[
+  [
+    "index instruction",
+    "五层架构与一次飞行",
+    "Architecture and one flight",
+    "找到工具、工作台和模拟器各自的位置，再沿一条指令看到下一次观测。",
+    "Locate the workbench, tools and simulator, then follow an instruction to its next observation."
+  ],
+  [
+    "first-flight workbench",
+    "Windows 首飞与工作台",
+    "Windows first flight and workbench",
+    "准备场景，在工作台测试模型和地图，最后从终端发出第一条飞行指令。",
+    "Prepare a scene, check the model and map in the workbench, then start a flight from the terminal."
+  ],
+  [
+    "terminal web-cli",
+    "CLI、工作区与会话",
+    "CLI, workspace and sessions",
+    "从终端找到 Web 保存的地图，开始对话、接续会话并释放场景。",
+    "Find a map saved in Web, start a conversation, hand off control and release the scene."
+  ],
+  [
+    "runner",
+    "运行一次评测",
+    "Run a benchmark",
+    "执行一个离线 episode，从报告确认动作、任务结果和清理状态。",
+    "Run one offline episode and inspect the action count, task result and cleanup status."
+  ],
+  [
+    "model decision",
+    "模型与一轮决策",
+    "Models and a decision round",
+    "分清端点连接与工具执行，沿一次请求追到工具回执。",
+    "Distinguish a reachable endpoint from a working tool and trace one request to its receipt."
+  ],
+  [
+    "history inspect-run",
+    "交互历史与运行检查",
+    "Interaction history and run inspection",
+    "沿遮阳伞飞行 D02–D04，把调用与回执配对，再查哪些证据真的进入了下一次请求。",
+    "Match calls to receipts across D02–D04 of the umbrella flight, then check what reached the next request."
+  ],
+  [
+    "skills tool-call new-skill",
+    "Skills：调用、组合与开发",
+    "Skills: call, compose and build",
+    "追踪一次嵌套工具调用，再亲手声明、启用和验证自己的只读技能。",
+    "Trace a nested tool call, then declare, enable and test your own read-only skill."
+  ],
+  [
+    "context state-view",
+    "Context：模型每轮看到什么",
+    "Context: what reaches the model",
+    "对照航点读取工具与状态视图，验证任务进度怎样进入模型请求。",
+    "Compare a waypoint reader with a state view and verify how progress enters the request."
+  ],
+  [
+    "policies turn-limit replace-policy",
+    "Policies：改变执行规则",
+    "Policies: change the rules",
+    "调小安全上限并验证拒绝结果，再沿执行链定位替换策略的位置。",
+    "Lower the yaw limit, verify a rejection and locate the policy that implements the rule."
+  ],
+  [
+    "manifest plugins-json toggle-plugin",
+    "插件 JSON：声明、启用与替换",
+    "Plugin JSON: declare, enable and replace",
+    "从一个模块声明追到有效工具清单，再验证模块开关与单项覆盖。",
+    "Follow a manifest into the effective catalog and verify module switches and contribution overrides."
+  ],
+  [
+    "interfaces scenes observations actions",
+    "场景、观测与动作",
+    "Scenes, observations and actions",
+    "获得一个场景实例，读观测、发送动作，再用新观测检查结果。",
+    "Acquire a scene instance, read an observation, send an action and check its outcome in a new observation."
+  ],
+  [
+    "connect-scene airsim unrealcv",
+    "AirSim 与 UnrealCV",
+    "AirSim and UnrealCV",
+    "追踪同一移动请求的两条适配路径，判断只换地图是否足够。",
+    "Trace two backend paths for one movement request and decide when changing the map is enough."
+  ],
+  [
+    "backend",
+    "接入新模拟器协议",
+    "Add a simulator protocol",
+    "将场景、观测和动作契约接入新协议，逐项验证能力。",
+    "Connect the scene, observation and action contracts to a new protocol and test each capability."
+  ],
+  [
+    "unreal-scene local-map ssh-map devices",
+    "场景、本地地图与远端地图",
+    "Scenes, local maps and remote maps",
+    "分别核对本机与 SSH 场景的路径，直到收到第一帧观测。",
+    "Check local and SSH scene paths and verify that a first observation arrives."
+  ],
+  [
+    "config-map cli http diagnose",
+    "配置、命令、HTTP 与故障定位",
+    "Configuration, CLI, HTTP and diagnosis",
+    "从可见症状定位配置、服务或执行记录，再查命令与接口。",
+    "Start with a symptom, locate the responsible profile, service or record, then look up the command or endpoint."
+  ]
+]

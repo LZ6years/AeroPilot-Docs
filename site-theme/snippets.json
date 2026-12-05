@@ -1,0 +1,142 @@
+{
+  "install": [
+    "powershell",
+    "git clone --branch master https://github.com/LZ6years/AeroPilot.git\ncd AeroPilot\nconda create -n aeropilot python=3.10 pip -y\nconda activate aeropilot\n.\\tools\\deployment\\install_windows.ps1\naeropilot --help"
+  ],
+  "web": [
+    "powershell",
+    "Push-Location frontend\nnpm.cmd ci\nnpm.cmd run build\nPop-Location\naeropilot web"
+  ],
+  "flight": [
+    "powershell",
+    "aeropilot chat"
+  ],
+  "status": [
+    "powershell",
+    "aeropilot status\naeropilot map stop"
+  ],
+  "list": [
+    "powershell",
+    "aeropilot plugins list | ConvertFrom-Json | Where-Object id -eq 'skills.pixel_depth'"
+  ],
+  "disable": [
+    "powershell",
+    "aeropilot plugins disable skills.pixel_depth\naeropilot plugins list | ConvertFrom-Json | Where-Object id -eq 'skills.pixel_depth'"
+  ],
+  "enable": [
+    "powershell",
+    "aeropilot plugins enable skills.pixel_depth\naeropilot plugins list | ConvertFrom-Json | Where-Object id -eq 'skills.pixel_depth'"
+  ],
+  "modOff": [
+    "json",
+    "{\"skills.pixel_depth\": {\"enabled\": false}}"
+  ],
+  "subOff": [
+    "json",
+    "{\n  \"enabled\": true,\n  \"contributions\": {\n    \"measure_pixel_depth\": {\"enabled\": false}\n  }\n}"
+  ],
+  "minimal": [
+    "json",
+    "{\n  \"roots\": [\"plugins\"],\n  \"modules\": {\n    \"skills.pixel_depth\": {\"enabled\": true}\n  }\n}"
+  ],
+  "saveMinimal": [
+    "powershell",
+    "$sample = Join-Path $env:TEMP (\"aeropilot-modules-\" + [guid]::NewGuid() + \".json\")\n[IO.File]::WriteAllText($sample, '{\"roots\":[\"plugins\"],\"modules\":{\"skills.pixel_depth\":{\"enabled\":true}}}')\n$report = aeropilot plugins inspect --config $sample --json | ConvertFrom-Json\n$report.contributions | Select-Object source,name"
+  ],
+  "inspect": [
+    "powershell",
+    "$report = aeropilot plugins check --config configs/plugins.json --contracts --json | ConvertFrom-Json\n@($report.contributions | Where-Object name -eq 'skill.pixel_depth.measure_pixel_depth').Count"
+  ],
+  "safeFrag": [
+    "json",
+    "{\"max_yaw_step_deg\": 45.0}"
+  ],
+  "safePrepare": [
+    "powershell",
+    "$trialDir = Join-Path $env:TEMP (\"aeropilot-policy-\" + [guid]::NewGuid())\nNew-Item -ItemType Directory -Path $trialDir | Out-Null\n$trial = Join-Path $trialDir \"plugins.json\"\nCopy-Item .\\configs\\plugins.json $trial\n$config = Get-Content -Raw $trial | ConvertFrom-Json\n$config.modules.'policies.uav_safety'.contributions.safety.options.max_yaw_step_deg = 45\n[IO.File]::WriteAllText($trial, ($config | ConvertTo-Json -Depth 32))"
+  ],
+  "safeProbe": [
+    "powershell",
+    "@'\nimport sys\nfrom pathlib import Path\nfrom src.core.plugins.configuration import load_plugin_config\nfrom src.core.plugins.modules import ModuleRegistry\nfrom src.uav.execution_step import ExecutionStep\nfrom plugins.policies.uav_safety.config import UavSafetyConfig\nfrom plugins.policies.uav_safety.safety import SafetySupervisor\n\nconfig, _ = load_plugin_config(Path(sys.argv[1]))\nregistry = ModuleRegistry.from_config(config)\npolicy = next(c for c in registry.contributions\n              if c.module_id == \"policies.uav_safety\" and c.id == \"safety\")\nprint(\"Effective limit:\", policy.options[\"max_yaw_step_deg\"])\nfor requested in (30, 45, 60, -60):\n    supervisor = SafetySupervisor(UavSafetyConfig.from_dict(policy.options))\n    step = ExecutionStep.tool_step(\"uav.turn_relative\", {\"yaw_deg\": requested}, \"offline check\")\n    result = supervisor.review_steps([step])\n    print(requested, \"->\", result.steps[0].args[\"yaw_deg\"],\n          \"| interventions:\", len(result.interventions))\n'@ | python - $trial"
+  ],
+  "safeExpected": [
+    "text",
+    "Effective limit: 45\n30 -> 30.0 | interventions: 0\n45 -> 45.0 | interventions: 0\n60 -> 45.0 | interventions: 1\n-60 -> -45.0 | interventions: 1"
+  ],
+  "demo": [
+    "powershell",
+    "$out = Join-Path $env:TEMP (\"aeropilot-route-\" + [guid]::NewGuid() + \".json\")\npython demos/plugin_extensions/demo.py --output $out\n$r = Get-Content -Raw $out | ConvertFrom-Json\n$r.ordinary.waypoint_index\n$r.composite.child.waypoint_index\n$r.replacement.child.implementation"
+  ],
+  "demoOut": [
+    "text",
+    "0\n1\nexternal"
+  ],
+  "manifest": [
+    "json",
+    "{\n  \"id\": \"read\",\n  \"type\": \"skill\",\n  \"name\": \"route.read\",\n  \"profile\": \"read\",\n  \"description\": \"Read route position.\",\n  \"entrypoint\": \"handler.py:read\",\n  \"input_schema\": {\"type\": \"object\"}\n}"
+  ],
+  "pixelArgs": [
+    "json",
+    "{\"observation_id\":\"obs_0001\",\"pixel_x\":41,\"pixel_y\":148}"
+  ],
+  "moduleOpt": [
+    "json",
+    "{\"options\":{\"merge_horizontal_m\":10.0}}"
+  ],
+  "paths": [
+    "text",
+    "CityEnviron/\n└── WindowsNoEditor/                         \n    └── CityEnviron/Binaries/Win64/CityEnviron.exe"
+  ],
+  "runDownloaded": [
+    "powershell",
+    "$probe = Join-Path (Get-Location) 'check_turn.py'\nGet-Content -Raw $probe | python - $trial"
+  ],
+  "skillMk": [
+    "powershell",
+    "New-Item -ItemType Directory -Path .\\docs-skill-demo\\route -Force | Out-Null"
+  ],
+  "skillManifest": [
+    "json",
+    "{\n  \"schema_version\": 1,\n  \"api_version\": 1,\n  \"id\": \"demo.route_note\",\n  \"contributions\": [\n    {\n      \"id\": \"read\",\n      \"type\": \"skill\",\n      \"name\": \"route.read\",\n      \"description\": \"Read the configured checkpoint name.\",\n      \"profile\": \"read\",\n      \"entrypoint\": \"handler.py:read\",\n      \"input_schema\": {\n        \"type\": \"object\",\n        \"properties\": {},\n        \"additionalProperties\": false\n      },\n      \"defaults\": {\n        \"checkpoint\": \"entrance\"\n      },\n      \"options_schema\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"checkpoint\": {\n            \"type\": \"string\",\n            \"minLength\": 1\n          }\n        },\n        \"additionalProperties\": false\n      }\n    }\n  ]\n}"
+  ],
+  "skillHandler": [
+    "python",
+    "from src.core.skills import SkillInvocation, SkillResult\n\n\ndef read(call: SkillInvocation) -> SkillResult:\n    checkpoint = call.options[\"checkpoint\"]\n    return SkillResult(\"Checkpoint read\", {\"checkpoint\": checkpoint})"
+  ],
+  "skillConfig": [
+    "json",
+    "{\n  \"roots\": [\n    \"docs-skill-demo\"\n  ],\n  \"modules\": {\n    \"demo.route_note\": {\n      \"enabled\": true,\n      \"contributions\": {\n        \"read\": {\n          \"options\": {\n            \"checkpoint\": \"courtyard\"\n          }\n        }\n      }\n    }\n  }\n}"
+  ],
+  "skillCheck": [
+    "powershell",
+    "$config = '.\\docs-skill-demo\\plugins.json'\n$report = aeropilot plugins check --config $config --contracts --json | ConvertFrom-Json\n$report.contributions | Select-Object source,name,entrypoint\naeropilot plugins call route.read --config $config --args '{}'"
+  ],
+  "sceneCheck": [
+    "powershell",
+    "aeropilot map list\naeropilot status"
+  ],
+  "mapView": [
+    "powershell",
+    "$map = Get-Content -Raw .\\configs\\maps\\cityenviron_win64.json | ConvertFrom-Json\n$map.map | Select-Object map_id,scene_id,root\n$map.map.launch.windows\n$map.map.airsim | Select-Object vehicle_name,camera_name"
+  ],
+  "wsCheck": [
+    "powershell",
+    "$prefs = Get-Content -Raw .\\.operator\\workbench\\settings.json | ConvertFrom-Json\n$prefs | Select-Object default_model,default_map\nTest-Path \".\\configs\\models\\$($prefs.default_model).json\"\nTest-Path \".\\configs\\maps\\$($prefs.default_map).json\"\naeropilot map list"
+  ],
+  "runner": [
+    "powershell",
+    "$out = Join-Path $env:TEMP (\"aeropilot-turn-\" + [guid]::NewGuid())\npython -X utf8 demos/offline_benchmark/demo.py --output $out\nGet-Content -Raw (Join-Path $out 'report.json') | ConvertFrom-Json"
+  ],
+  "statecheck": [
+    "powershell",
+    "$out = Join-Path $env:TEMP (\"aeropilot-route-\" + [guid]::NewGuid() + \".json\")\npython demos/plugin_extensions/demo.py --output $out\n$r = Get-Content -Raw $out | ConvertFrom-Json\n$r.ordinary.waypoint_index\n$r.composite.child.waypoint_index\n$r.model_messages | ConvertTo-Json -Depth 6"
+  ],
+  "policycheck": [
+    "powershell",
+    "$out = Join-Path $env:TEMP (\"aeropilot-route-\" + [guid]::NewGuid() + \".json\")\npython demos/plugin_extensions/demo.py --output $out\n$r = Get-Content -Raw $out | ConvertFrom-Json\n$r.safety_rejected\n$r.replacement.child.implementation"
+  ],
+  "readApi": [
+    "powershell",
+    "$api = 'http://127.0.0.1:8000/api/v1'\nInvoke-RestMethod \"$api/health\"\nInvoke-RestMethod \"$api/environment-profiles\" | Select-Object -ExpandProperty items"
+  ]
+}
