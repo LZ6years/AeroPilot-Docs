@@ -238,12 +238,6 @@ dialog button {
 .table-card td:last-child {
   color: inherit;
 }
-.tablenote {
-  margin: 0;
-  padding: 12px 15px;
-  color: #46616a;
-  font-size: 13px;
-}
 .subresults {
   font:
     500 28px Georgia,
@@ -327,9 +321,6 @@ dialog .table-card {
   .paper-method .evidence article {
     grid-row: 2;
     grid-column: 1/-1;
-  }
-  .tablenote {
-    font-size: 12px;
   }
 }
 

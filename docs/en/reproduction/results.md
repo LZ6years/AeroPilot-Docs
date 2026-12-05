@@ -1,18 +1,18 @@
 # Reconcile the paper results
 
-This page maps run artifacts to the paper tables. Preserve selection, scoring code and unfinished tasks before computing averages.
+This page maps run artifacts to the paper tables. Reference values below reproduce Tables 1–5 of the paper, as displayed on the [research homepage](https://lz6years.github.io/AeroPilot-Docs/#results). Preserve selection, scoring code and unfinished tasks before computing averages for a reproduction.
 
 ## Tables and execution settings {#tables}
 
 | Paper table | Selected population | Metrics / paper reference |
 |---|---|---|
 | 1 · UAV-Flow | 273 Fixed + the same 273 Open IDs | Human SR; 92.31% / 90.11% |
-| 2 · AerialVLN-S | val_seen / val_unseen, all difficulties | SR / OSR / SDTW pending full-trajectory verification; horizontal NE |
-| 3 · TravelUAV | test_seen, Full / Easy / Hard over 1,418 retained cases | SR 44.92% / 55.94% / 31.34%; OSR 47.74% / 59.90% / 32.76%; NE, SPL; front view only |
+| 2 · AerialVLN-S | val_seen / val_unseen, all difficulties | SR 20.42% / 16.01%; OSR 26.43% / 25.61%; SDTW, horizontal NE |
+| 3 · TravelUAV | test_seen, Full / Easy / Hard | SR 47.67% / 58.88% / 33.86%; OSR 51.62% / 63.86% / 36.54%; NE, SPL |
 | 4 · Components | Fixed 100 AerialVLN-S + 100 TravelUAV episodes | Full, module-stacked context, without knowledge, plan management, map skills |
 | 5 · Visual budget | Fixed 100 + 100 episodes; 20% shorter / 80% longer paths | B=10/20/30; SR, nDTW or NE, input/output tokens and calls per task |
 
-Tables 1–3 are main experiments; Tables 4–5 have their own cohorts. Baselines are cited upstream results; this repository does not contain every baseline's training and execution workflow. The research homepage uses verified 20 m figures and marks pending cells. The retained TravelUAV set includes 21 collision-disabled replacements.
+Tables 1–3 are main experiments; Tables 4–5 have their own cohorts. Baselines are cited upstream results; this repository does not contain every baseline's training and execution workflow. The homepage reproduces the paper's table values; use your own completed run artifacts when checking a reproduction.
 
 ## Which files contain the measurements? {#artifacts}
 
@@ -71,6 +71,6 @@ The paper commit predates the main branch's new module.json assembly. Validate a
 
 Sum input_tokens, output_tokens and valid calls per task, then average across the same task cohort; K means divide by 1,000. Retain failed/retried requests and missing usage, recording whether compactor calls are included. A per-request average is different from a per-task average.
 
-Each budget was checked against the same 200 selected episodes. At B=10/20/30, the retained AerialVLN-S SR is 5% / 12% / 8% and TravelUAV SR is 13% / 13% / 21%. The visual-budget table uses navigation and request-cost figures from the same retained records.
+Table 5 reports AerialVLN-S SR of 12.00% / 15.00% / 13.00% and TravelUAV SR of 37.00% / 38.00% / 43.00% for B=10/20/30. At B=30, TravelUAV NE is 93.95 m; average input/output tokens are 1794.14K / 7.53K and average calls are 58.39 per task. These are the paper's reference values, not a fresh evaluation of the downloaded cohorts.
 
 Current verifiable coverage includes pinned commands, data selection, recovered cohorts and partial environment records. Remaining gaps are frozen Table 4 ablation configs, complete AerialVLN-S main-experiment trajectories and checksums for all scene files. Mark a table verified only after these are resolved and its runs are completed.

@@ -3,8 +3,9 @@ const terms = {
   Setting: "设置",
   "Fixed instructions": "固定指令",
   "Open instructions": "开放指令",
-  "Learning-based methods": "学习型方法",
-  "Zero-shot methods": "零样本方法",
+  Statistical: "统计方法",
+  "Learning-based": "学习型方法",
+  "Zero-shot": "零样本方法",
   "Validation Seen": "已见环境验证集",
   "Validation Unseen": "未见环境验证集",
   Full: "全部",
@@ -91,7 +92,7 @@ function makeTable(i) {
     const body = t.createTBody();
     if (group.label) {
       const th = document.createElement("th");
-      th.colSpan = columns.length + (spec.model ? 2 : 1) + 1;
+      th.colSpan = columns.length + (spec.model ? 2 : 1);
       th.scope = "rowgroup";
       th.textContent = term(group.label);
       const row = body.insertRow();
@@ -140,17 +141,6 @@ function card(i, expanded = false) {
   scroll.setAttribute("aria-label", say(...spec.title));
   scroll.append(makeTable(i));
   shell.append(scroll);
-  const p = document.createElement("p");
-  p.className = "tablenote";
-  p.textContent =
-    say(...spec.note) +
-    (i < 3
-      ? say(
-          " Bold: best. Underline: second best, including ties.",
-          " 加粗为最佳，下划线为次佳，包括并列。",
-        )
-      : "");
-  shell.append(p);
   return shell;
 }
 function openTable(i) {
@@ -202,7 +192,7 @@ function drawResults() {
           "</th><td>" +
           term(settings[i]) +
           "</td><td>" +
-          (Number.isFinite(Number(s)) ? s + "%" : say("Pending verification", "待复核")) +
+          s + "%" +
           "</td></tr>",
       )
       .join("") +

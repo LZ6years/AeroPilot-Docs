@@ -7,11 +7,11 @@
     <title>AeroPilot · Aerial Vision-Language Navigation</title>
     <link rel="icon" href="media/mark.png" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="v2.css?v=full-demos" />
+    <link rel="stylesheet" href="v2.css?v=paper-tables" />
     <script defer src="episodes-v2.js"></script>
-    <script defer src="paper-data.js"></script>
+    <script defer src="paper-data.js?v=paper-tables"></script>
     <script defer src="v2.js?v=full-demos"></script>
-    <script defer src="table-ui.js"></script>
+    <script defer src="table-ui.js?v=paper-tables"></script>
   </head>
   <body>
     <a class="skip" href="#flights" data-zh="跳至飞行回放"
@@ -225,10 +225,9 @@
           <h2 data-zh="实验结果">Experimental results</h2>
           <p><a href="docs/en/reproduction/results/" data-doc-path="reproduction/results/" data-zh="复现这些结果 →">Reproduce these results →</a></p>
           <p
-            data-zh="先看七种设置的总体成功率，再看基准对比、消融和视觉预算。导航结果统一使用 20 米口径，待复核的值单独标记。"
+            data-zh="论文中的基准对比、组件消融与视觉预算实验。"
           >
-            Overall success rates across seven settings, followed by benchmark comparisons,
-            ablations and the visual-budget study. Navigation SR uses 20 m, with pending values marked.
+            Benchmark comparisons, component ablations and visual-budget experiments from the paper.
           </p>
           <div id="tables"></div>
         </div>

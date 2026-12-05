@@ -1,18 +1,18 @@
 # 汇总论文结果
 
-本页将运行产物对应到论文表格。先保存选择清单、评分代码和未完成任务，再计算均值。
+本页将运行产物对应到论文表格。下列参考值与[研究主页](https://lz6years.github.io/AeroPilot-Docs/?lang=zh#results)均采用论文表 1–5 的原始数值。复现时先保存选择清单、评分代码和未完成任务，再计算自己的运行均值。
 
 ## 表格与运行设置 {#tables}
 
-| Paper table | Selected population | Metrics / paper reference |
+| 论文表格 | 实验设置 | 指标与论文参考值 |
 |---|---|---|
-| 1 · UAV-Flow | 273 Fixed + the same 273 Open IDs | Human SR; 92.31% / 90.11% |
-| 2 · AerialVLN-S | val_seen / val_unseen, all difficulties | SR / OSR / SDTW pending full-trajectory verification; horizontal NE |
-| 3 · TravelUAV | test_seen, Full / Easy / Hard over 1,418 retained cases | SR 44.92% / 55.94% / 31.34%; OSR 47.74% / 59.90% / 32.76%; NE, SPL; front view only |
-| 4 · Components | Fixed 100 AerialVLN-S + 100 TravelUAV episodes | Full, module-stacked context, without knowledge, plan management, map skills |
-| 5 · Visual budget | Fixed 100 + 100 episodes; 20% shorter / 80% longer paths | B=10/20/30; SR, nDTW or NE, input/output tokens and calls per task |
+| 1 · UAV-Flow | Fixed、Open 各 273 个相同案例 | 人工 SR：92.31% / 90.11% |
+| 2 · AerialVLN-S | val_seen / val_unseen，全部难度 | SR：20.42% / 16.01%；OSR：26.43% / 25.61%；SDTW、水平 NE |
+| 3 · TravelUAV | test_seen，Full / Easy / Hard | SR：47.67% / 58.88% / 33.86%；OSR：51.62% / 63.86% / 36.54%；NE、SPL |
+| 4 · 组件消融 | 两个基准各固定 100 个案例 | 完整方法、模块分组上下文，以及移除知识、计划管理或地图技能 |
+| 5 · 视觉预算 | 两个基准各固定 100 个案例；短路径占 20%、长路径占 80% | B=10/20/30；SR、nDTW 或 NE，以及每任务 token 与调用数 |
 
-表 1–3 是主实验，表 4–5 使用各自子集。基线数值引用论文中的上游结果；本仓库没有提供全部基线的训练与执行流程。研究主页展示已核对的 20 米统计，待复核项以短横线表示。TravelUAV 的保留案例包含 21 条关闭碰撞的替换运行。
+表 1–3 是主实验，表 4–5 使用各自子集。基线数值引用论文中的上游结果；本仓库没有提供全部基线的训练与执行流程。主页按论文原表展示数值，检查复现结果时则读取自己完成运行后生成的产物。
 
 ## 从哪些文件读数？ {#artifacts}
 
@@ -71,6 +71,6 @@ Table 5 使用相同案例清单和模型，分别将个人 context 配置的 `h
 
 先逐 task 累加模型请求的 input_tokens、output_tokens、有效调用数，再对同一批任务取平均；K 表示除以 1000。保留调用失败、重试与缺失 usage，单独记录 compactor 请求是否计入。不能把每次请求的平均值当作每任务平均值。
 
-已对照固定案例清单核验了三个预算下各 200 条保留记录。B=10/20/30 的 AerialVLN-S SR 为 5% / 12% / 8%，TravelUAV SR 为 13% / 13% / 21%。成本和其他导航指标使用同一组保留记录。
+论文表 5 中，B=10/20/30 的 AerialVLN-S SR 为 12.00% / 15.00% / 13.00%，TravelUAV SR 为 37.00% / 38.00% / 43.00%。B=30 时，TravelUAV NE 为 93.95 m，每任务平均输入 / 输出 token 为 1794.14K / 7.53K，平均调用数为 58.39。这些是论文参考值，不代表对下载的案例清单重新执行了一次评测。
 
 当前可核验的是固定版本命令、数据选择、已找到的 cohort 和部分环境记录。完整表 4 的冻结消融配置、AerialVLN-S 主实验完整评分轨迹、所有场景文件校验和仍是明确缺口。补齐并实际运行后，才标记对应表格验证通过。
