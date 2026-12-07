@@ -116,3 +116,11 @@ Take the run ID from chat or the workbench. Look under `.operator/workbench/runs
 ### Inspect evidence {#inspect-run-2}
 
 Locate the instruction, public intent, requested arguments and receipt via [interaction history](history.md). Compare observed pose or pixels before and after the action. Distinguish a missing tool, a rejected request, an accepted device command and a completed goal; each sends you to a different debugging page.
+
+## Storage and permanent deletion {#storage}
+
+Open **Settings → Data and storage** to locate the workbench root, configurations, state database, managed import copies and service logs. The displayed scan time tells you when directory sizes were last measured.
+
+Deletion is permanent after confirmation. Deleting a chat removes its messages and links while keeping independent run files. Deleting a run removes only files with verified workbench ownership; external source directories are kept. Deleting a model or map removes the saved profile while historical task snapshots remain. Active sessions, defaults and other live references can block deletion; resolve the reported reference before retrying.
+
+On upgrade, legacy recycle-bin entries are processed using the same protections. Per-object results are written to `.operator/workbench/state/deletion-migration.json`. Inspect blocked entries, resolve their references and restart to retry unresolved entries. There is no restore or undo-deletion operation in the new interface.

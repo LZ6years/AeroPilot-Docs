@@ -74,10 +74,16 @@ In Settings → Models enter the provider model ID, base URL, protocol and key. 
 
 ![Model form](assets/web-model-setup.png)
 
-Under Maps choose the CityEnviron template. Enter a local ID and the extracted scene executable, then save and select the default map. Saving the profile does not start Unreal.
+In Settings → Environment, open **Manage maps** and choose the CityEnviron template. Enter a local ID and the extracted scene executable, then save and select the default map. Saving the profile does not start Unreal. **Starting pose → Simulator default spawn** uses the scene's own starting point; choose **Custom starting pose** only when you need an explicit position and orientation. If the default spawn is in collision, configure a clear custom starting pose before connecting again.
 
 ![Map form](assets/web-map-setup.png)
 
 ### Verify a change {#workbench-2}
 
 In Module configuration change the switch, validate, then save a new version. A new task uses it. Reload Web and [read the same state in CLI](manifest.md#toggle-plugin). For an existing task, compare its actual call and receipt in [the run inspector](history.md#inspect-run).
+
+### Manage saved profiles and storage {#workbench-3}
+
+Model cards show the provider and current default. Open a card to inspect its connection details, edit it or test the connection. Map management keeps edit, copy, export and deletion together. Module configuration has its own Settings entry; the former Advanced settings address redirects there.
+
+**Settings → Data and storage** shows the workbench root, run and configuration locations, directory sizes and free disk space. Copy the root path to locate the files. The page refreshes about every 10 seconds; directory scans are cached for up to one minute. See [deletion and ownership](history.md#storage) before removing a saved object.

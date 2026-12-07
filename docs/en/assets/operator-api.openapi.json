@@ -5,32 +5,13 @@
     "version": "1.0.0"
   },
   "paths": {
-    "/api/v1/storage/scan": {
-      "post": {
-        "tags": [
-          "storage"
-        ],
-        "summary": "Scan",
-        "operationId": "scan_api_v1_storage_scan_post",
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/recycle-bin": {
+    "/api/v1/storage/usage": {
       "get": {
         "tags": [
           "storage"
         ],
-        "summary": "Listing",
-        "operationId": "listing_api_v1_recycle_bin_get",
+        "summary": "Storage Usage",
+        "operationId": "storage_usage_api_v1_storage_usage_get",
         "responses": {
           "200": {
             "description": "Successful Response",
@@ -43,234 +24,13 @@
         }
       }
     },
-    "/api/v1/storage/items": {
-      "get": {
+    "/api/v1/objects/{kind}/{identity}": {
+      "delete": {
         "tags": [
           "storage"
         ],
-        "summary": "Storage Items",
-        "operationId": "storage_items_api_v1_storage_items_get",
-        "parameters": [
-          {
-            "name": "kind",
-            "in": "query",
-            "required": false,
-            "schema": {
-              "type": "string",
-              "default": "all",
-              "title": "Kind"
-            }
-          },
-          {
-            "name": "offset",
-            "in": "query",
-            "required": false,
-            "schema": {
-              "type": "integer",
-              "minimum": 0,
-              "default": 0,
-              "title": "Offset"
-            }
-          },
-          {
-            "name": "limit",
-            "in": "query",
-            "required": false,
-            "schema": {
-              "type": "integer",
-              "maximum": 100,
-              "minimum": 1,
-              "default": 25,
-              "title": "Limit"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/storage/{kind}/{identity}/preview": {
-      "post": {
-        "tags": [
-          "storage"
-        ],
-        "summary": "Cleanup Preview",
-        "operationId": "cleanup_preview_api_v1_storage__kind___identity__preview_post",
-        "parameters": [
-          {
-            "name": "kind",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Kind"
-            }
-          },
-          {
-            "name": "identity",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Identity"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/storage/{kind}/{identity}/cleanup": {
-      "post": {
-        "tags": [
-          "storage"
-        ],
-        "summary": "Cleanup",
-        "operationId": "cleanup_api_v1_storage__kind___identity__cleanup_post",
-        "parameters": [
-          {
-            "name": "kind",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Kind"
-            }
-          },
-          {
-            "name": "identity",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Identity"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/CleanupConfirmation"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/recycle-bin/{kind}/{identity}/trash": {
-      "post": {
-        "tags": [
-          "storage"
-        ],
-        "summary": "Trash",
-        "operationId": "trash_api_v1_recycle_bin__kind___identity__trash_post",
-        "parameters": [
-          {
-            "name": "kind",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Kind"
-            }
-          },
-          {
-            "name": "identity",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Identity"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {}
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/recycle-bin/{kind}/{identity}/restore": {
-      "post": {
-        "tags": [
-          "storage"
-        ],
-        "summary": "Restore",
-        "operationId": "restore_api_v1_recycle_bin__kind___identity__restore_post",
+        "summary": "Delete Object",
+        "operationId": "delete_object_api_v1_objects__kind___identity__delete",
         "parameters": [
           {
             "name": "kind",
@@ -393,16 +153,6 @@
               "default": "",
               "title": "Query"
             }
-          },
-          {
-            "name": "trashed",
-            "in": "query",
-            "required": false,
-            "schema": {
-              "type": "boolean",
-              "default": false,
-              "title": "Trashed"
-            }
           }
         ],
         "responses": {
@@ -446,90 +196,6 @@
         },
         "responses": {
           "201": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Conversation"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/conversations/{identity}/trash": {
-      "post": {
-        "tags": [
-          "conversations"
-        ],
-        "summary": "Trash",
-        "operationId": "trash_api_v1_conversations__identity__trash_post",
-        "parameters": [
-          {
-            "name": "identity",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Identity"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Conversation"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/api/v1/conversations/{identity}/restore": {
-      "post": {
-        "tags": [
-          "conversations"
-        ],
-        "summary": "Restore",
-        "operationId": "restore_api_v1_conversations__identity__restore_post",
-        "parameters": [
-          {
-            "name": "identity",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Identity"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
             "description": "Successful Response",
             "content": {
               "application/json": {
@@ -3015,58 +2681,6 @@
         }
       }
     },
-    "/api/v1/environment-profiles/{identity}/disable": {
-      "post": {
-        "tags": [
-          "settings"
-        ],
-        "summary": "Disable Environment",
-        "operationId": "disable_environment_api_v1_environment_profiles__identity__disable_post",
-        "parameters": [
-          {
-            "name": "identity",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "title": "Identity"
-            }
-          }
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "$ref": "#/components/schemas/EnvironmentDisable"
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "Successful Response",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/EnvironmentProfilePublic"
-                }
-              }
-            }
-          },
-          "422": {
-            "description": "Validation Error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/HTTPValidationError"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
     "/api/v1/workspace": {
       "get": {
         "tags": [
@@ -4137,9 +3751,9 @@
       },
       "Capabilities": {
         "properties": {
-          "recycle_bin": {
+          "permanent_delete": {
             "type": "boolean",
-            "title": "Recycle Bin",
+            "title": "Permanent Delete",
             "default": false
           },
           "schema_version": {
@@ -4349,20 +3963,6 @@
           "contributions"
         ],
         "title": "CatalogModule"
-      },
-      "CleanupConfirmation": {
-        "properties": {
-          "token": {
-            "type": "string",
-            "pattern": "^[a-f0-9]{64}$",
-            "title": "Token"
-          }
-        },
-        "type": "object",
-        "required": [
-          "token"
-        ],
-        "title": "CleanupConfirmation"
       },
       "ConfigurationChange": {
         "properties": {
@@ -5240,21 +4840,6 @@
         ],
         "title": "DecisionView",
         "description": "Stable correlation fields around extensible module calls and results."
-      },
-      "EnvironmentDisable": {
-        "properties": {
-          "revision": {
-            "type": "integer",
-            "minimum": 1.0,
-            "title": "Revision"
-          }
-        },
-        "additionalProperties": false,
-        "type": "object",
-        "required": [
-          "revision"
-        ],
-        "title": "EnvironmentDisable"
       },
       "EnvironmentImport": {
         "properties": {

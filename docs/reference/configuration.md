@@ -12,7 +12,7 @@
 
 模型 Key 明文保存在被 Git 忽略的本机模型文件中。网页只显示是否已配置；模型列表和任务快照使用脱敏字段。编辑其他字段时保留现有 Key。模型协议支持 `chat_completions` 和 `responses`。
 
-受管地图需要可执行程序、匹配的相机和载具，以及该场景验证过的 `initialization.initial_state`。位置为 NED 米，姿态为 XYZW 单位四元数。CityEnviron 模板支持 `AEROPILOT_CITYENVIRON_ROOT`，AirVLN 和 UnrealZoo 对应 `AEROPILOT_AIRVLN_ROOT`、`AEROPILOT_UNREALZOO_ROOT`。环境变量在服务启动前设置；也可以在文件中直接填写解压目录。Web 中的地图来源显示实际文件位置。
+受管地图需要可执行程序、匹配的相机和载具。未配置 `initialization.initial_state` 时使用模拟器默认出生点，仍检查观测和碰撞；需要自定义起点时再填写位姿。位置为 NED 米，姿态为 XYZW 单位四元数。CityEnviron 模板支持 `AEROPILOT_CITYENVIRON_ROOT`，AirVLN 和 UnrealZoo 对应 `AEROPILOT_AIRVLN_ROOT`、`AEROPILOT_UNREALZOO_ROOT`。环境变量在服务启动前设置；也可以在文件中直接填写解压目录。Web 中的地图来源显示实际文件位置。
 
 ## 迁移旧工作台
 

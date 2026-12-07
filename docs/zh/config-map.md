@@ -70,7 +70,7 @@
 | 模型 / 环境配置 | 配置模型端点与地图 |
 | 模块目录 / 配置版本 | 发现模块、校验、保存新版本 |
 | 对话 / 会话 / 运行 | 查看用户指令、连接与冻结结果 |
-| 存储 / 回收站 / 服务 | 管理本机数据或服务生命周期 |
+| 存储 / 对象删除 / 服务 | 管理本机数据或服务生命周期 |
 
 可在[仓库 OpenAPI 快照](assets/operator-api.openapi.json)查方法与请求 schema，接入前与当前服务的 `/openapi.json` 核对。飞行代码请读 [EnvClient](interfaces.md)。
 
@@ -84,9 +84,9 @@
 
 <details><summary>config-profiles (5)</summary><ul><li><code>GET /api/v1/config-profiles</code> — Profiles</li><li><code>POST /api/v1/config-profiles/validate</code> — Validate Configuration</li><li><code>GET /api/v1/config-profiles/{profile_id}</code> — Revision</li><li><code>GET /api/v1/config-profiles/{profile_id}/diff</code> — Difference</li><li><code>POST /api/v1/config-profiles/{profile_id}/revisions</code> — Save Revision</li></ul></details>
 
-<details><summary>conversations (15)</summary><ul><li><code>GET /api/v1/conversations</code> — Conversations</li><li><code>POST /api/v1/conversations</code> — Create</li><li><code>GET /api/v1/conversations/{identity}</code> — Get</li><li><code>PATCH /api/v1/conversations/{identity}</code> — Update</li><li><code>GET /api/v1/conversations/{identity}/events</code> — Events</li><li><code>POST /api/v1/conversations/{identity}/input-requests/{request_id}/answers</code> — Answer</li><li><code>GET /api/v1/conversations/{identity}/messages</code> — Messages</li><li><code>POST /api/v1/conversations/{identity}/messages</code> — Submit</li><li><code>GET /api/v1/conversations/{identity}/model-selection</code> — Selected Model</li><li><code>PUT /api/v1/conversations/{identity}/model-selection</code> — Select Model</li><li><code>POST /api/v1/conversations/{identity}/restore</code> — Restore</li><li><code>GET /api/v1/conversations/{identity}/snapshot</code> — Snapshot</li><li><code>POST /api/v1/conversations/{identity}/task-imports</code> — Upload</li><li><code>GET /api/v1/conversations/{identity}/task-imports/{import_id}</code> — Preview</li><li><code>POST /api/v1/conversations/{identity}/trash</code> — Trash</li></ul></details>
+<details><summary>conversations (13)</summary><ul><li><code>GET /api/v1/conversations</code> — Conversations</li><li><code>POST /api/v1/conversations</code> — Create</li><li><code>GET /api/v1/conversations/{identity}</code> — Get</li><li><code>PATCH /api/v1/conversations/{identity}</code> — Update</li><li><code>GET /api/v1/conversations/{identity}/events</code> — Events</li><li><code>POST /api/v1/conversations/{identity}/input-requests/{request_id}/answers</code> — Answer</li><li><code>GET /api/v1/conversations/{identity}/messages</code> — Messages</li><li><code>POST /api/v1/conversations/{identity}/messages</code> — Submit</li><li><code>GET /api/v1/conversations/{identity}/model-selection</code> — Selected Model</li><li><code>PUT /api/v1/conversations/{identity}/model-selection</code> — Select Model</li><li><code>GET /api/v1/conversations/{identity}/snapshot</code> — Snapshot</li><li><code>POST /api/v1/conversations/{identity}/task-imports</code> — Upload</li><li><code>GET /api/v1/conversations/{identity}/task-imports/{import_id}</code> — Preview</li></ul></details>
 
-<details><summary>environment-profiles (9)</summary><ul><li><code>GET /api/v1/environment-profiles</code> — Environment Profiles</li><li><code>POST /api/v1/environment-profiles</code> — Create Environment</li><li><code>POST /api/v1/environment-profiles/import</code> — Import Environments</li><li><code>POST /api/v1/environment-profiles/import-preview</code> — Preview Environment Import</li><li><code>POST /api/v1/environment-profiles/validate</code> — Validate Environment</li><li><code>GET /api/v1/environment-profiles/{identity}</code> — Environment Profile</li><li><code>PATCH /api/v1/environment-profiles/{identity}</code> — Update Environment</li><li><code>POST /api/v1/environment-profiles/{identity}/disable</code> — Disable Environment</li><li><code>GET /api/v1/environment-profiles/{identity}/export</code> — Export Environment</li></ul></details>
+<details><summary>environment-profiles (8)</summary><ul><li><code>GET /api/v1/environment-profiles</code> — Environment Profiles</li><li><code>POST /api/v1/environment-profiles</code> — Create Environment</li><li><code>POST /api/v1/environment-profiles/import</code> — Import Environments</li><li><code>POST /api/v1/environment-profiles/import-preview</code> — Preview Environment Import</li><li><code>POST /api/v1/environment-profiles/validate</code> — Validate Environment</li><li><code>GET /api/v1/environment-profiles/{identity}</code> — Environment Profile</li><li><code>PATCH /api/v1/environment-profiles/{identity}</code> — Update Environment</li><li><code>GET /api/v1/environment-profiles/{identity}/export</code> — Export Environment</li></ul></details>
 
 <details><summary>environments (1)</summary><ul><li><code>GET /api/v1/environments</code> — Environments</li></ul></details>
 
@@ -96,9 +96,9 @@
 
 <details><summary>module-catalog (1)</summary><ul><li><code>GET /api/v1/module-catalog</code> — Catalog</li></ul></details>
 
-<details><summary>path-browser (1)</summary><ul><li><code>POST /api/v1/path-browser/list</code> — Browse</li></ul></details>
+<details><summary>objects (1)</summary><ul><li><code>DELETE /api/v1/objects/{kind}/{identity}</code> — Delete Object</li></ul></details>
 
-<details><summary>recycle-bin (3)</summary><ul><li><code>GET /api/v1/recycle-bin</code> — Listing</li><li><code>POST /api/v1/recycle-bin/{kind}/{identity}/restore</code> — Restore</li><li><code>POST /api/v1/recycle-bin/{kind}/{identity}/trash</code> — Trash</li></ul></details>
+<details><summary>path-browser (1)</summary><ul><li><code>POST /api/v1/path-browser/list</code> — Browse</li></ul></details>
 
 <details><summary>runs (14)</summary><ul><li><code>GET /api/v1/runs</code> — Runs</li><li><code>GET /api/v1/runs/import-sources</code> — Import Sources</li><li><code>POST /api/v1/runs/imports</code> — Import Run</li><li><code>POST /api/v1/runs/imports/upload</code> — Upload Run</li><li><code>GET /api/v1/runs/{identity}/activity</code> — Activity</li><li><code>GET /api/v1/runs/{identity}/assets/{asset_id}</code> — Asset</li><li><code>GET /api/v1/runs/{identity}/configuration</code> — Configuration</li><li><code>GET /api/v1/runs/{identity}/decisions/{decision_id}</code> — Decision</li><li><code>GET /api/v1/runs/{identity}/decisions/{decision_id}/audit</code> — Audit</li><li><code>GET /api/v1/runs/{identity}/decisions/{decision_id}/context</code> — Context</li><li><code>GET /api/v1/runs/{identity}/evaluation</code> — Evaluation</li><li><code>GET /api/v1/runs/{identity}/invocations</code> — Invocations</li><li><code>GET /api/v1/runs/{identity}/process</code> — Process</li><li><code>GET /api/v1/runs/{identity}/timeline</code> — Timeline</li></ul></details>
 
@@ -108,7 +108,7 @@
 
 <details><summary>settings (2)</summary><ul><li><code>PUT /api/v1/settings/default-model</code> — Default Model</li><li><code>GET /api/v1/settings/runtime-summary</code> — Runtime Summary</li></ul></details>
 
-<details><summary>storage (4)</summary><ul><li><code>GET /api/v1/storage/items</code> — Storage Items</li><li><code>POST /api/v1/storage/scan</code> — Scan</li><li><code>POST /api/v1/storage/{kind}/{identity}/cleanup</code> — Cleanup</li><li><code>POST /api/v1/storage/{kind}/{identity}/preview</code> — Cleanup Preview</li></ul></details>
+<details><summary>storage (1)</summary><ul><li><code>GET /api/v1/storage/usage</code> — Storage Usage</li></ul></details>
 
 <details><summary>workspace (5)</summary><ul><li><code>GET /api/v1/workspace</code> — Workspace</li><li><code>GET /api/v1/workspace/current</code> — Current Conversation</li><li><code>PUT /api/v1/workspace/current/{identity}</code> — Choose Conversation</li><li><code>PUT /api/v1/workspace/defaults/{kind}/{identity}</code> — Set Default</li><li><code>GET /api/v1/workspace/map-templates</code> — Map Templates</li></ul></details>
 

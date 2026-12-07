@@ -60,7 +60,7 @@ The build places the homepage at the site root and the guides under `docs/en/` a
 
 In repository Settings → Pages, select **GitHub Actions** as the build source. Pull requests build and validate the site. Pushes to `main` and manual workflow runs on `main` publish it through `.github/workflows/docs.yml`.
 
-When an application interface changes, update its guide and exported OpenAPI snapshot here. The current runtime guides were migrated from application commit `7422a7979296e2dbf60ac6080cc4daf59a278e97`. Paper reproduction remains tied to the separately documented `paper-test` commit.
+When an application interface changes, update its guide and exported OpenAPI snapshot here. The current workbench guidance and API snapshots target application commit `d3e0e59c7bd81345adb4649980f68f0dffe2eadf`. Paper reproduction remains tied to the separately documented `paper-test` commit.
 
 ## 中文维护说明
 

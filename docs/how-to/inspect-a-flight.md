@@ -15,7 +15,7 @@
 
 | 相对工作台目录 | 内容 |
 |---|---|
-| `state/operator.sqlite3` | 对话、消息、运行关联、版本记录、回收站以及当前会话选择。SQLite 运行时可能产生 WAL 和 SHM 文件。 |
+| `state/operator.sqlite3` | 对话、消息、运行关联、版本记录、永久删除记录以及当前会话选择。SQLite 运行时可能产生 WAL 和 SHM 文件。 |
 | `state/task_results/<session_id>/` | 导入导航任务的首轮摘要。配置评测器时可能有指标、轨迹读取边界；异常时可能有错误文件。 |
 | `state/imports/` | 已导入的历史运行副本，供回放。 |
 | `import-sources/` | 允许显式选取历史运行的来源目录。 |
@@ -24,3 +24,5 @@
 | `backups/` | 迁移时显式替换的本机配置备份。 |
 
 旧版本的 `state/model-secrets/` 保存凭据引用对应的文件。迁移命令在原 Windows 用户下读取受保护的凭据，并写入用户选择的本机模型 JSON。旧数据库可能位于 `.operator/operator.sqlite3`，可显式指定迁移来源。
+
+存储占用和删除范围见新版[运行检查：存储与永久删除](../zh/history.md#storage)。当前默认配置和活动环境受保护，旧回收站迁移的逐项结果保存在 `state/deletion-migration.json`。
