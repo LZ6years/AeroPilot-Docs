@@ -1,20 +1,53 @@
-# AeroPilot website and documentation
+<p align="center">
+  <img src="docs/assets/brand/aeropilot-transparent.png" width="120" height="120" alt="AeroPilot logo">
+</p>
 
-This repository publishes the research homepage, nine flight replays, paper figures and bilingual documentation for AeroPilot.
+<h1 align="center">
+  <a href="https://arxiv.org/pdf/2612.09613">AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition</a>
+</h1>
 
-[Research homepage](https://lz6years.github.io/AeroPilot-Docs/) · [Full demonstrations](https://lz6years.github.io/AeroPilot-Docs/#demos) · [English Docs](https://lz6years.github.io/AeroPilot-Docs/docs/en/) · [中文文档](https://lz6years.github.io/AeroPilot-Docs/docs/zh/) · [Application source](https://github.com/LZ6years/AeroPilot)
+<p align="center">
+  Shizhou Zhang<sup>1</sup> · Zequan Wang<sup>1</sup> · Yinghui Xing<sup>1</sup> · Yang Jin<sup>1</sup><br>
+  Le Liu<sup>1</sup> · Di Xu<sup>2</sup> · Peng Wang<sup>1</sup>
+</p>
 
-The application source repository requires a GitHub account with repository access. Its README covers installation and first flight. Detailed guides and the website are maintained here.
+<p align="center">
+  <sup>1</sup> Northwestern Polytechnical University<br>
+  <sup>2</sup> Huawei Technologies Ltd.
+</p>
 
-## Flight demonstrations
+<p align="center">
+  <a href="https://arxiv.org/pdf/2612.09613">Paper</a> ·
+  <a href="https://lz6years.github.io/AeroPilot-Docs/">Website</a> ·
+  <a href="https://lz6years.github.io/AeroPilot-Docs/docs/en/">Docs (EN)</a> / <a href="https://lz6years.github.io/AeroPilot-Docs/docs/zh/">中文</a> ·
+  <a href="https://github.com/LZ6years/AeroPilot">Code</a>
+</p>
 
-Each GIF shows 20-second highlights. Click to watch the complete silent video.
+## News
+
+- **2026-12-06** — Our paper is now available on [arXiv](https://arxiv.org/abs/2612.09613).
+- **2026-12** — The [project website](https://lz6years.github.io/AeroPilot-Docs/) is live, with complete demonstrations, nine recorded flight replays, paper results and bilingual documentation.
+
+## Introduction
+
+AeroPilot is a unified agent framework for aerial vision-language navigation. A multimodal model composes shared knowledge, perception, flight and progress-control skills using a chronological history of observations, tool calls and execution feedback. The same mechanism supports motion instructions, route following and goal search across UAV-Flow, AerialVLN-S and TravelUAV without task-specific training.
+
+[![AeroPilot framework: interaction history, shared skills and execution feedback](website/media/framework.png)](https://lz6years.github.io/AeroPilot-Docs/#method)
+
+Explore the [framework](https://lz6years.github.io/AeroPilot-Docs/#method), [experimental results](https://lz6years.github.io/AeroPilot-Docs/#results) and [paper case studies](https://lz6years.github.io/AeroPilot-Docs/#case-studies) on the project website. The application code repository currently requires access permission.
+
+## Demonstrations
+
+Each GIF shows about 20 seconds of highlights. Click an animation or its link to watch the complete silent video.
 
 ### UAV-Flow · Clarify, then approach
 
 [![UAV-Flow highlights](website/media/demos/uav-flow.gif)](https://lz6years.github.io/AeroPilot-Docs/?demo=uav-flow#demos)
 
 AeroPilot asks for clarification, follows your choice, and approaches the intended umbrella. [Watch full video · 34.5 s](https://lz6years.github.io/AeroPilot-Docs/?demo=uav-flow#demos)
+
+<details>
+<summary>More demonstrations · AerialVLN-S and TravelUAV</summary>
 
 ### AerialVLN-S · Follow a multi-landmark route
 
@@ -28,42 +61,22 @@ AeroPilot follows a multi-landmark route, adjusts its viewpoint near cables, and
 
 AeroPilot searches the city from a target description and confirms the blue motorcycle. [Watch full video · 112.2 s](https://lz6years.github.io/AeroPilot-Docs/?demo=traveluav#demos)
 
+</details>
+
 Scene footage is an HD replay of recorded trajectories. Phone traces come from the recorded runs.
 
-## Build and preview
+## Citation
 
-Use a Python 3.10+ environment, then run from this repository root.
+If you find AeroPilot useful in your research, please cite:
 
-```powershell
-python -m pip install -r requirements-docs.txt
-python tools/deployment/build_pages.py
-python -m unittest discover -s tests -v
-python -m http.server 8080 --bind 127.0.0.1 --directory site
+```bibtex
+@misc{zhang2026aeropilotunifyingaerialvisionlanguage,
+      title={AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition},
+      author={Shizhou Zhang and Zequan Wang and Yinghui Xing and Yang Jin and Le Liu and Di Xu and Peng Wang},
+      year={2026},
+      eprint={2612.09613},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2612.09613},
+}
 ```
-
-Open `http://127.0.0.1:8080/` for the research homepage, `/docs/en/` for English and `/docs/zh/` for Chinese. The build uses the files in this repository.
-
-## Where to edit
-
-| Content | Source |
-|---|---|
-| Research homepage, replay index, result tables and media | `website/` |
-| English and Chinese chapters, figures and downloadable examples | `docs/en/` and `docs/zh/` |
-| Additional shared images and earlier documentation | `docs/assets/` and the remaining `docs/` folders |
-| Navigation and site URLs | `mkdocs.yml` and `mkdocs-zh.yml` |
-| Theme, shared examples and compatibility anchors | `site-theme/` |
-| Full-site assembly and earlier URL redirects | `tools/deployment/` |
-
-The build places the homepage at the site root and the guides under `docs/en/` and `docs/zh/`. Preserve chapter anchors when editing so links from the application README continue to work.
-
-## Publish
-
-In repository Settings → Pages, select **GitHub Actions** as the build source. Pull requests build and validate the site. Pushes to `main` and manual workflow runs on `main` publish it through `.github/workflows/docs.yml`.
-
-When an application interface changes, update its guide and exported OpenAPI snapshot here. The current workbench guidance and API snapshots target application commit `d3e0e59c7bd81345adb4649980f68f0dffe2eadf`. Paper reproduction remains tied to the separately documented `paper-test` commit.
-
-## 中文维护说明
-
-在 `website/` 修改研究主页，在 `docs/zh/` 和 `docs/en/` 修改中英文详细文档。用上面的命令构建并检查，推送到 `main` 后由 Actions 发布。
-
-应用代码、插件、评测、CLI 和 Web 工作台在 AeroPilot 仓库维护。文档中的安装命令进入应用仓库执行。接口变更时同步修改对应章节和 OpenAPI 快照，并注明适用代码版本。
